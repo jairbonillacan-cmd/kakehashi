@@ -1,0 +1,51 @@
+{
+  "name": "kakehashi-jp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kakehashi — Tri-Bridge Japanese learning studio (JP ↔ ES-MX ↔ EN) powered by devand-ui, React Compiler, and Cloudflare Workers + D1.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && cf deploy",
+    "db:migrate:local": "cf d1 migrations apply kakehashi-db --local",
+    "typecheck": "tsc -b --noEmit",
+    "lint": "eslint .",
+    "guardrails": "node scripts/verify-guardrails.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm run lint && npm run guardrails && npm run test && npm run build"
+  },
+  "dependencies": {
+    "devand-ui": "file:./packages/devand-ui",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/preset-typescript": "^7.28.0",
+    "@cloudflare/vite-plugin": "^2.0.3",
+    "@eslint/js": "^9.39.5",
+    "@rolldown/plugin-babel": "^0.3.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.3.1",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "cf": "^1.1.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^16.5.0",
+    "happy-dom": "^21.0.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}

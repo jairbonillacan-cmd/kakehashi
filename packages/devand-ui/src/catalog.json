@@ -1,0 +1,3053 @@
+{
+  "name": "devand-ui",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-09",
+  "counts": {
+    "buttons": 20,
+    "inputs": 18,
+    "modals": 16,
+    "anim-modal": 10,
+    "anim-micro": 9,
+    "components": 8,
+    "themes": 38,
+    "nav": 7
+  },
+  "items": [
+    {
+      "id": "btn.style-1",
+      "category": "buttons",
+      "label": "Hero Pill CTA (style-1)",
+      "description": "Botón pill héroe de 64px de radio con escala elástica 1.06 en hover.",
+      "classes": [
+        "style-1",
+        "primary-container",
+        "on-primary-container-text"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-1 primary-container on-primary-container-text\">Comenzar</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--md-sys-color-on-primary-container",
+        "--motion-scale"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-2",
+      "category": "buttons",
+      "label": "Compact Tonal (style-2)",
+      "description": "Botón compacto de superficie con estado [active] hacia primary-container.",
+      "classes": [
+        "style-2"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-2\">Acción compacta</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-surface-container",
+        "--md-sys-color-on-background"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-2.rounded",
+      "category": "buttons",
+      "label": "Overshoot Pill (style-2.rounded)",
+      "description": "Botón con expansión de padding por resorte en hover y pill completa en [active].",
+      "classes": [
+        "style-2",
+        "rounded"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-2 rounded\">Filtro activo</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--ease-spring-pad",
+        "--ease-spring-radius"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-2.playful",
+      "category": "buttons",
+      "label": "Playful Morph (style-2.playful)",
+      "description": "Botón compacto que muta radio (12px → 24px → 64px) y padding elástico.",
+      "classes": [
+        "style-2",
+        "playful"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-2 playful\">Etiqueta dinámica</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--ease-spring-pad",
+        "--ease-spring-radius"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-3",
+      "category": "buttons",
+      "label": "Tactile Elastic (style-3)",
+      "description": "Botón táctil de 24px de radio con squash/stretch elástico al presionar.",
+      "classes": [
+        "style-3",
+        "primary-container",
+        "on-primary-container-text"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-3 primary-container on-primary-container-text\">Guardar cambios</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--ease-press",
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-4",
+      "category": "buttons",
+      "label": "Inline Pill (style-4)",
+      "description": "Píldora inline ligera de 24px ideal para barras secundarias o enlaces de acción.",
+      "classes": [
+        "style-4"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-4\">Ver detalles</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-surface-container",
+        "--ease-out"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-5",
+      "category": "buttons",
+      "label": "Icon Circle (style-5)",
+      "description": "Botón circular de 44×44px para iconos de acción rápida o flotantes.",
+      "classes": [
+        "style-5",
+        "primary-container",
+        "on-primary-container-text"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-5 primary-container on-primary-container-text\" aria-label=\"Añadir\">+</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--ease-out"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-6",
+      "category": "buttons",
+      "label": "Hairline Minimal (style-6)",
+      "description": "Botón compacto con borde hairline 1px inset para acciones inline sutiles.",
+      "classes": [
+        "style-6"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-6\">Editar</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-outline-variant",
+        "--md-sys-color-background"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-7",
+      "category": "buttons",
+      "label": "Workhorse Standard (style-7)",
+      "description": "Botón estándar oficial de Stepbro (12px radio, feedback scale 0.97).",
+      "classes": [
+        "style-7"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7\">Acción estándar</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-surface-container",
+        "--md-sys-color-surface-container-high"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-7.primary-pill",
+      "category": "buttons",
+      "label": "Primary Pill (style-7.primary-pill)",
+      "description": "CTA principal en píldora redondeada con acento primary-container.",
+      "classes": [
+        "style-7",
+        "primary-container",
+        "on-primary-container-text",
+        "rounded"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 primary-container on-primary-container-text rounded\">Crear proyecto</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--md-sys-color-on-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-7.glass",
+      "category": "buttons",
+      "label": "Glass Pill (style-7.variant-glass)",
+      "description": "Botón translúcido estilo cristal con borde degradado y backdrop-filter 8px.",
+      "classes": [
+        "style-7",
+        "rounded",
+        "variant-glass"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded variant-glass\"><span>Acción Glass</span></button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-neutral-on-background",
+        "--md-sys-color-background"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-7.bright",
+      "category": "buttons",
+      "label": "Bright Highlight (style-7.variant-bright)",
+      "description": "Botón principal con brillo especular superior 20% y aura cromática.",
+      "classes": [
+        "style-7",
+        "primary-container",
+        "on-primary-container-text",
+        "rounded",
+        "variant-bright"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 primary-container on-primary-container-text rounded variant-bright\">Publicar ahora</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--md-sys-color-on-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-7.cap",
+      "category": "buttons",
+      "label": "Gloss Cap (style-7.style-cap)",
+      "description": "Botón estilo tapa física con bisel superior brillante 2.8px inset.",
+      "classes": [
+        "style-7",
+        "primary-container",
+        "on-primary-container-text",
+        "rounded",
+        "style-cap"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 primary-container on-primary-container-text rounded style-cap\">Confirmar</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-primary",
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-7.icon",
+      "category": "buttons",
+      "label": "Icon Button (style-7.for-icon)",
+      "description": "Botón cuadrado/circular 40×40px (o 32px con .small) para iconos de toolbar.",
+      "classes": [
+        "style-7",
+        "for-icon",
+        "rounded",
+        "surface-container-low"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 for-icon rounded surface-container-low\" aria-label=\"Configuración\"><span class=\"material-symbols-rounded\">settings</span></button>",
+      "jsApi": "hydrateIcons(rootEl)",
+      "cssTokens": [
+        "--md-icon-size",
+        "--md-sys-color-surface-container-low"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.style-8",
+      "category": "buttons",
+      "label": "Hero Circle Tile (style-8)",
+      "description": "Botón circular 1:1 de 72px+ para disparadores héroe o acciones centrales.",
+      "classes": [
+        "style-8",
+        "primary-container",
+        "on-primary-container-text"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-8 primary-container on-primary-container-text\" aria-label=\"Acción principal\">GO</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.spring-pop",
+        "anim.hover-tilt-glare",
+        "anim.shimmer-sweep",
+        "anim.error-shake",
+        "anim.icon-fill",
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "btn.split",
+      "category": "buttons",
+      "label": "Split Button (Popover + Anchor)",
+      "description": "Acción primaria unida a menú secundario desplegable con commandfor y CSS Anchor Positioning.",
+      "classes": [
+        "btn-split"
+      ],
+      "htmlSnippet": "<div class=\"btn-split\"><button type=\"button\" class=\"btn-split__main\">Guardar</button><button type=\"button\" class=\"btn-split__toggle\" commandfor=\"split-menu\" command=\"toggle-popover\" aria-expanded=\"false\" aria-label=\"Más opciones\">▾</button><div id=\"split-menu\" class=\"btn-split__menu\" popover=\"auto\"><div focusgroup=\"menu wrap\"><button type=\"button\" class=\"btn-split__option\">Guardar como borrador</button><button type=\"button\" class=\"btn-split__option\">Programar</button></div></div></div>",
+      "jsApi": "initNewButtons(rootEl, { onToast })",
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--md-sys-color-surface-container-low"
+      ],
+      "compatibleWith": [
+        "anim.spring-pop",
+        "anim.ripple"
+      ]
+    },
+    {
+      "id": "btn.async",
+      "category": "buttons",
+      "label": "Async Morph Button",
+      "description": "Botón con ancho estable cero-CLS que transiciona idle → loading spinner → success.",
+      "classes": [
+        "style-7",
+        "primary-container",
+        "on-primary-container-text",
+        "rounded",
+        "btn-async"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 primary-container on-primary-container-text rounded btn-async\" data-idle-label=\"Sincronizar\">Sincronizar</button>",
+      "jsApi": "initNewButtons(rootEl, { onAsyncComplete })",
+      "cssTokens": [
+        "--md-sys-color-success",
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.shimmer-sweep",
+        "anim.ripple"
+      ]
+    },
+    {
+      "id": "btn.hold-confirm",
+      "category": "buttons",
+      "label": "Hold-to-Confirm Destructive",
+      "description": "Botón destructivo con llenado clip-path 1s por puntero o teclado (Space/Enter).",
+      "classes": [
+        "btn-hold-confirm"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"btn-hold-confirm\"><span class=\"btn-hold-confirm__fill\" aria-hidden=\"true\"></span><span class=\"btn-hold-confirm__label\">Mantén 1s para borrar</span></button>",
+      "jsApi": "initNewButtons(rootEl, { onHoldConfirm })",
+      "cssTokens": [
+        "--md-sys-color-error",
+        "--md-sys-color-error-container"
+      ],
+      "compatibleWith": [
+        "anim.error-shake"
+      ]
+    },
+    {
+      "id": "btn.icon-swap",
+      "category": "buttons",
+      "label": "Icon-Swap Copy Button",
+      "description": "Botón que intercambia icono y texto con micro-blur al copiar (copy → check).",
+      "classes": [
+        "style-7",
+        "rounded",
+        "btn-icon-swap"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded btn-icon-swap\"><span class=\"material-symbols-rounded swap-icon\">content_copy</span><span class=\"swap-label\">Copiar token</span></button>",
+      "jsApi": "initNewButtons(rootEl, { onIconSwap })",
+      "cssTokens": [
+        "--ease-out",
+        "--motion-scale"
+      ],
+      "compatibleWith": [
+        "anim.ripple",
+        "anim.icon-fill"
+      ]
+    },
+    {
+      "id": "btn.fab-morph",
+      "category": "buttons",
+      "label": "Plus-to-Menu Morph FAB",
+      "description": "FAB 56×56px que muta a squircle 16px, rota + 45° y despliega acciones escalonadas.",
+      "classes": [
+        "fab-morph"
+      ],
+      "htmlSnippet": "<div class=\"fab-morph\"><button type=\"button\" class=\"fab-morph__trigger\" aria-expanded=\"false\" aria-label=\"Acciones rápidas\"><span class=\"fab-morph__plus\">+</span></button><div class=\"fab-morph__items\"><button type=\"button\" class=\"style-7 rounded fab-morph__item\">Nueva tarea</button><button type=\"button\" class=\"style-7 rounded fab-morph__item\">Nueva nota</button></div></div>",
+      "jsApi": "initNewButtons(rootEl, { onFabAction })",
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--ease-spring-radius"
+      ],
+      "compatibleWith": [
+        "anim.spring-pop",
+        "anim.icon-fill"
+      ]
+    },
+    {
+      "id": "input.style-1",
+      "category": "inputs",
+      "label": "Input Sólido (input.style-1)",
+      "description": "Campo de relleno neutro surface-container con anillo primary al foco.",
+      "classes": [
+        "style-1"
+      ],
+      "htmlSnippet": "<input type=\"text\" class=\"style-1\" placeholder=\"Nombre del proyecto\" />",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-surface-container",
+        "--md-sys-color-primary"
+      ],
+      "compatibleWith": [
+        "anim.error-shake"
+      ]
+    },
+    {
+      "id": "input.style-2",
+      "category": "inputs",
+      "label": "Input Elevado Hairline (input.style-2)",
+      "description": "Campo sobre background con borde 1px inset y micro-sombra sutil.",
+      "classes": [
+        "style-2"
+      ],
+      "htmlSnippet": "<input type=\"text\" class=\"style-2\" placeholder=\"Título de la tarea\" />",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-background",
+        "--md-sys-color-surface-container-high"
+      ],
+      "compatibleWith": [
+        "anim.error-shake"
+      ]
+    },
+    {
+      "id": "input.style-3",
+      "category": "inputs",
+      "label": "Input Glass Pill (input.style-3)",
+      "description": "Campo de vidrio translúcido pill 24px con backdrop-filter 12px.",
+      "classes": [
+        "style-3"
+      ],
+      "htmlSnippet": "<input type=\"search\" class=\"style-3\" placeholder=\"Buscar en tu espacio…\" />",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-neutral-background",
+        "--md-sys-color-neutral-on-background"
+      ],
+      "compatibleWith": [
+        "anim.error-shake"
+      ]
+    },
+    {
+      "id": "input.style-4",
+      "category": "inputs",
+      "label": "Input Inline Transparente (input.style-4)",
+      "description": "Campo sin fondo para edición inline de encabezados y títulos.",
+      "classes": [
+        "style-4"
+      ],
+      "htmlSnippet": "<input type=\"text\" class=\"style-4 title-large weight-600\" value=\"Título editable\" />",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-surface-container-low"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "input.style-5",
+      "category": "inputs",
+      "label": "Input Hover Reveal (input.style-5)",
+      "description": "Transparente en reposo que revela fondo suave al pasar cursor o enfocar.",
+      "classes": [
+        "style-5"
+      ],
+      "htmlSnippet": "<input type=\"text\" class=\"style-5\" placeholder=\"Añadir descripción…\" />",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-surface-container-low"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "input.style-6",
+      "category": "inputs",
+      "label": "Input Tinte Suave (input.style-6)",
+      "description": "Campo con tinte incremental 3% → 6% y borde hairline en foco.",
+      "classes": [
+        "style-6"
+      ],
+      "htmlSnippet": "<input type=\"text\" class=\"style-6\" placeholder=\"Etiqueta rápida\" />",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-neutral-on-background",
+        "--md-sys-color-outline-variant"
+      ],
+      "compatibleWith": [
+        "anim.error-shake"
+      ]
+    },
+    {
+      "id": "input.floating-label",
+      "category": "inputs",
+      "label": "Floating Label CSS ([data-input-label])",
+      "description": "Envoltorio CSS puro con etiqueta superior embebida y soporte de estado :user-invalid.",
+      "classes": [
+        "style-2"
+      ],
+      "htmlSnippet": "<div data-input-label=\"Correo electrónico\"><input type=\"email\" class=\"style-2\" required placeholder=\"tu@correo.com\" /></div>",
+      "jsApi": "initAccessibleForms(formEl, { onToast })",
+      "cssTokens": [
+        "--md-sys-color-outline",
+        "--md-sys-color-error"
+      ],
+      "compatibleWith": [
+        "anim.error-shake"
+      ]
+    },
+    {
+      "id": "input.autogrow",
+      "category": "inputs",
+      "label": "Textarea Auto-Grow (field-sizing)",
+      "description": "Textarea que crece automáticamente con `field-sizing: content` y fallback CSS Grid.",
+      "classes": [
+        "growable-textarea",
+        "sb-autogrow",
+        "style-2"
+      ],
+      "htmlSnippet": "<div class=\"growable-textarea\"><textarea class=\"style-2 sb-autogrow\" rows=\"3\" placeholder=\"Escribe notas largas…\"></textarea></div>",
+      "jsApi": "initAccessibleForms(formEl)",
+      "cssTokens": [
+        "--md-sys-color-surface-container-high"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "comp.custom-select",
+      "category": "inputs",
+      "label": "Native Customizable <select> (base-select)",
+      "description": "Selector nativo estilizado con `appearance: base-select`, `::picker(select)` y fallback OS.",
+      "classes": [
+        "sb-custom-select"
+      ],
+      "htmlSnippet": "<select class=\"sb-custom-select\" aria-label=\"Prioridad\"><button><selectedcontent></selectedcontent></button><option value=\"high\">Alta</option><option value=\"med\" selected>Media</option><option value=\"low\">Baja</option></select>",
+      "jsApi": null,
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "comp.pretty-select",
+      "category": "inputs",
+      "label": "PrettySelect (Popover + Anchor)",
+      "description": "Selector enriquecido con puntos de color, top-layer Popover API y teclado completo.",
+      "classes": [
+        "pretty-select"
+      ],
+      "htmlSnippet": "<div class=\"pretty-select\"><button type=\"button\" class=\"pretty-select__trigger\" commandfor=\"ps-menu\" command=\"toggle-popover\" aria-expanded=\"false\"><span class=\"pretty-select__dot\"></span><span class=\"pretty-select__label\">Diseño</span></button><div id=\"ps-menu\" class=\"pretty-select__menu\" popover=\"auto\" role=\"listbox\"><button type=\"button\" class=\"option\" role=\"option\" aria-selected=\"true\" data-value=\"design\" data-color=\"#5844ff\">Diseño</button></div></div>",
+      "jsApi": "initPrettySelect(rootEl, { onChange })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.list-unfold"
+      ]
+    },
+    {
+      "id": "comp.pretty-choice",
+      "category": "inputs",
+      "label": "PrettyChoice (Gloss Spring Cards)",
+      "description": "Tarjetas de selección exclusiva con brillo especular y transición elástica al seleccionar.",
+      "classes": [
+        "pretty-choice"
+      ],
+      "htmlSnippet": "<div role=\"radiogroup\" class=\"simple-container gap-8\"><button type=\"button\" class=\"pretty-choice is-selected\" role=\"radio\" aria-checked=\"true\" data-value=\"a\">Opción A</button><button type=\"button\" class=\"pretty-choice\" role=\"radio\" aria-checked=\"false\" data-value=\"b\">Opción B</button></div>",
+      "jsApi": "initPrettyChoice(rootEl, { onChange })",
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--ease-spring-soft"
+      ],
+      "compatibleWith": [
+        "anim.spring-pop"
+      ]
+    },
+    {
+      "id": "comp.pretty-tabs",
+      "category": "inputs",
+      "label": "PrettyTabs (Sliding Anchor Pill)",
+      "description": "Pestañas con píldora deslizante impulsada por CSS Anchor Positioning y fallback ResizeObserver.",
+      "classes": [
+        "pretty-tabs"
+      ],
+      "htmlSnippet": "<div class=\"pretty-tabs\" role=\"tablist\"><div class=\"pretty-tabs__indicator\" aria-hidden=\"true\"></div><button type=\"button\" class=\"pretty-tabs__tab active\" role=\"tab\" aria-selected=\"true\" data-value=\"all\">Todas</button><button type=\"button\" class=\"pretty-tabs__tab\" role=\"tab\" aria-selected=\"false\" data-value=\"open\">Abiertas</button></div>",
+      "jsApi": "initPrettyTabs(rootEl, { onChange })",
+      "cssTokens": [
+        "--md-sys-color-surface-container",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    },
+    {
+      "id": "comp.pretty-details",
+      "category": "inputs",
+      "label": "PrettyDetails Accordion (::details-content)",
+      "description": "Acordeón nativo `<details>` con animación fluida de altura vía `interpolate-size: allow-keywords`.",
+      "classes": [
+        "pretty-details"
+      ],
+      "htmlSnippet": "<details class=\"pretty-details\" name=\"faq\"><summary>¿Cómo funciona?</summary><div class=\"pretty-details__body\">Se expande suavemente sin calcular alturas en JavaScript.</div></details>",
+      "jsApi": "initDetailsNameFallback(rootEl)",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--ease-signature"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "comp.pretty-calendar",
+      "category": "inputs",
+      "label": "PrettyCalendar (3 vistas + SharedAxis)",
+      "description": "Calendario 1:1 de Stepbro con vistas días/meses/años y transición SharedAxis M3.",
+      "classes": [
+        "d2-cal"
+      ],
+      "htmlSnippet": "<div id=\"calendar-mount\"></div>",
+      "jsApi": "mountPrettyCalendar(containerEl, { value, clearable: true, onSelect })",
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--md-sys-color-surface-container-low"
+      ],
+      "compatibleWith": [
+        "anim.radial-origin",
+        "anim.liquid-goo"
+      ]
+    },
+    {
+      "id": "comp.pretty-time",
+      "category": "inputs",
+      "label": "PrettyTime (Reloj Analógico SVG)",
+      "description": "Selector horario 1:1 con carátula SVG 240×240, arrastre polar 1:1 y auto-avance hora→minuto.",
+      "classes": [
+        "d2-time"
+      ],
+      "htmlSnippet": "<div id=\"time-mount\"></div>",
+      "jsApi": "mountPrettyTime(containerEl, { value: '14:15', format: '12', onCommit })",
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--md-sys-color-surface-container-low"
+      ],
+      "compatibleWith": [
+        "anim.radial-origin",
+        "anim.liquid-goo"
+      ]
+    },
+    {
+      "id": "comp.select-menu",
+      "category": "inputs",
+      "label": "SelectMenu (Secciones plegables + búsqueda)",
+      "description": "Lista desplegable 1:1 con búsqueda sin acentos, grupos colapsables, dots y selección múltiple.",
+      "classes": [
+        "d2-select-menu"
+      ],
+      "htmlSnippet": "<div id=\"select-menu-mount\"></div>",
+      "jsApi": "mountSelectMenu(containerEl, { options, searchable: true, sections, onSelect })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary"
+      ],
+      "compatibleWith": [
+        "anim.list-unfold"
+      ]
+    },
+    {
+      "id": "comp.switch",
+      "category": "inputs",
+      "label": "Switch Nativo (<input switch>)",
+      "description": "Interruptor accesible usando `<input type='checkbox' switch>` con fallback estilizado.",
+      "classes": [
+        "sb-switch",
+        "sb-switch__input"
+      ],
+      "htmlSnippet": "<label class=\"sb-switch\"><input type=\"checkbox\" switch class=\"sb-switch__input\" checked /><span>Activar sincronización</span></label>",
+      "jsApi": "initSwitchesAndSliders(rootEl)",
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--md-sys-color-surface-container-highest"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "comp.magnetic-slider",
+      "category": "inputs",
+      "label": "Magnetic Snap Slider",
+      "description": "Control deslizante táctil y de teclado con puntos de anclaje magnético (0/25/50/75/100%).",
+      "classes": [
+        "sb-slider"
+      ],
+      "htmlSnippet": "<div class=\"sb-slider\" style=\"--slider-pct: 50%\"><div class=\"sb-slider__track-wrap\" role=\"slider\" tabindex=\"0\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"50\"><div class=\"sb-slider__track\"><div class=\"sb-slider__fill\"></div></div><div class=\"sb-slider__thumb\"></div></div><span data-slider-val>50%</span></div>",
+      "jsApi": "initSwitchesAndSliders(rootEl, { onChange })",
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--slider-pct"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "modal.default",
+      "category": "modals",
+      "label": "Modal Estándar (<dialog>)",
+      "description": "Diálogo nativo en top-layer con light-dismiss (`closedby='any'`) y cierre asimétrico.",
+      "classes": [
+        "sb-dialog",
+        "sb-dialog--stage",
+        "modal-window"
+      ],
+      "htmlSnippet": "<dialog class=\"sb-dialog sb-dialog--stage\" closedby=\"any\"><div class=\"modal-window-container\"><div class=\"modal-window d2-modal-surface d2-modal--slim\">…</div></div></dialog>",
+      "jsApi": "openModal(dialogEl, { originEl: triggerBtn, variant: \"liquid-goo\" })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "modal.settings-tabs",
+      "category": "modals",
+      "label": "Modal Configuración (3 pestañas 1:1)",
+      "description": "Ventana de Configuración estilo Stepbro con pestañas Cuenta / Apariencia / IA y morph líquido.",
+      "classes": [
+        "sb-dialog",
+        "sb-dialog--stage",
+        "sb-dialog--settings-stage",
+        "modal-window",
+        "increased"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded\" data-open-settings>Configuración</button>",
+      "jsApi": "DevandUI.openModal({ preset: \"settings\", variant: \"liquid-goo\", trigger: btn })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "modal.command-palette",
+      "category": "modals",
+      "label": "Command Palette (⌘K)",
+      "description": "Paleta de comandos de alta frecuencia con apertura 0ms por teclado e IME-safe Enter.",
+      "classes": [
+        "sb-dialog",
+        "sb-cmdk"
+      ],
+      "htmlSnippet": "<dialog id=\"sb-cmdk-dialog\" class=\"sb-dialog sb-cmdk\" closedby=\"any\">…</dialog>",
+      "jsApi": "initCommandPalette(dialogEl, { commands, onToast })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-outline-variant"
+      ],
+      "compatibleWith": [
+        "anim.instant-kbd",
+        "anim.fade-scale",
+        "anim.flow-in-blur"
+      ]
+    },
+    {
+      "id": "modal.buy-me-a-coffee",
+      "category": "modals",
+      "label": "Buy me a coffee (SupportModal)",
+      "description": "Modal de apoyo 1:1 con presets de monto ($2/$3/$5/$10), input libre validado y velo radial.",
+      "classes": [
+        "d2-support-wrap"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 primary-container on-primary-container-text rounded\">Buy me a coffee</button>",
+      "jsApi": "DevandUI.openModal({ preset: \"buy-me-a-coffee\", variant: \"radial-origin\", trigger: btn })",
+      "cssTokens": [
+        "--md-sys-color-primary-container",
+        "--md-sys-color-background"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "modal.feedback",
+      "category": "modals",
+      "label": "Ver Feedback (Lista + Detalle)",
+      "description": "Modal completo 1:1 con filtros de estado, compositor, votos y vista detalle con comentarios.",
+      "classes": [
+        "d2-fb-wrap"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded\">Ver Feedback</button>",
+      "jsApi": "DevandUI.openModal({ preset: \"feedback\", variant: \"flip-morph\", trigger: btn })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "modal.note-feedback",
+      "category": "modals",
+      "label": "Recado en Nota (NoteFeedback Pill)",
+      "description": "Píldora flotante compacta para enviar instrucciones rápidas sobre una nota al agente.",
+      "classes": [
+        "d2-note-feedback-pill"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded\">Recado en nota</button>",
+      "jsApi": "DevandUI.openModal({ preset: \"note-feedback\", variant: \"flip-morph\", trigger: btn })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "modal.create-task",
+      "category": "modals",
+      "label": "Agregar Tarea (Pickers Anidados)",
+      "description": "Formulario modal 1:1 con selectores anidados reales de estado, prioridad, calendario y reloj.",
+      "classes": [
+        "d2-create-task"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 primary-container on-primary-container-text rounded\">Agregar tarea</button>",
+      "jsApi": "DevandUI.openModal({ preset: \"create-task\", variant: \"radial-origin\", trigger: btn, onConfirm })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "modal.delete-task",
+      "category": "modals",
+      "label": "Eliminar Tarea (ConfirmDialog)",
+      "description": "Confirmación destructiva 1:1 con énfasis error-container y energía líquida contenida (0.3).",
+      "classes": [
+        "d2-confirm-dialog",
+        "d2-danger-btn"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 error-container error-text rounded\">Eliminar tarea</button>",
+      "jsApi": "DevandUI.openModal({ preset: \"delete-task\", variant: \"danger-pop\", trigger: btn, data: { taskTitle: \"Mi tarea\" } })",
+      "cssTokens": [
+        "--md-sys-color-error-container",
+        "--md-sys-color-error"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "modal.calendar",
+      "category": "modals",
+      "label": "Modal Calendario (PrettyCalendar)",
+      "description": "Modal compacto que aloja PrettyCalendar (días/meses/años + SharedAxis) con botón quitar fecha.",
+      "classes": [
+        "d2-cal"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded\">Elegir fecha</button>",
+      "jsApi": "DevandUI.openModal({ preset: \"calendar\", variant: \"radial-origin\", trigger: btn, onConfirm })",
+      "cssTokens": [
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "modal.time-picker",
+      "category": "modals",
+      "label": "Modal Horarios (Reloj SVG)",
+      "description": "Modal compacto que aloja PrettyTime con reloj analógico arrastrable 12h/24h.",
+      "classes": [
+        "d2-time"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded\">Elegir hora</button>",
+      "jsApi": "DevandUI.openModal({ preset: \"time-picker\", variant: \"radial-origin\", trigger: btn, onConfirm })",
+      "cssTokens": [
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "modal.list-deploy",
+      "category": "modals",
+      "label": "Desplegar Lista (SelectMenu)",
+      "description": "Lista desplegable anclada a la opción seleccionada estilo macOS con búsqueda y grupos.",
+      "classes": [
+        "d2-select-menu"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded\">Elegir proyecto</button>",
+      "jsApi": "DevandUI.openModal({ preset: \"list-deploy\", variant: \"list-unfold\", trigger: btn, onConfirm })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.liquid-goo",
+        "anim.radial-origin",
+        "anim.flip-morph",
+        "anim.flow-in-blur",
+        "anim.fade-scale",
+        "anim.list-unfold",
+        "anim.sheet-slide",
+        "anim.danger-pop",
+        "anim.view-transition",
+        "anim.instant-kbd"
+      ]
+    },
+    {
+      "id": "menu.options-translucent",
+      "category": "modals",
+      "label": "Menú Opciones Translúcido (NavMenu)",
+      "description": "Menú flotante anclado al botón origen con cristal translúcido y cascada inversa flowIn.",
+      "classes": [
+        "modal-window",
+        "style-translucent",
+        "d2-options-menu-modal"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded\">Opciones</button>",
+      "jsApi": "openNavMenu(dialogEl, triggerBtn) // o DevandUI.openModal({ preset: \"options-menu\", variant: \"flow-in-blur\", trigger: btn })",
+      "cssTokens": [
+        "--md-sys-color-neutral-background",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.flow-in-blur",
+        "anim.flip-morph",
+        "anim.liquid-goo",
+        "anim.fade-scale"
+      ]
+    },
+    {
+      "id": "sheet.bottom-snap",
+      "category": "modals",
+      "label": "Bottom Sheet Arrastrable",
+      "description": "Hoja inferior en `<dialog>` con arrastre táctil 1:1, goma elástica hacia arriba y flick por velocidad.",
+      "classes": [
+        "sb-dialog",
+        "sb-sheet"
+      ],
+      "htmlSnippet": "<dialog id=\"sb-bottom-sheet\" class=\"sb-dialog sb-sheet\" closedby=\"any\"><div class=\"sb-sheet__handle\"></div>…</dialog>",
+      "jsApi": "initBottomSheet(sheetEl); openModal(sheetEl, { variant: \"sheet-slide\" })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--ease-out"
+      ],
+      "compatibleWith": [
+        "anim.sheet-slide",
+        "anim.fade-scale"
+      ]
+    },
+    {
+      "id": "comp.context-menu",
+      "category": "modals",
+      "label": "Context Menu (Cursor Anchor)",
+      "description": "Menú contextual por clic derecho posicionado en el cursor mediante Popover API + Anchor Positioning.",
+      "classes": [
+        "sb-context-menu"
+      ],
+      "htmlSnippet": "<div data-context-zone>Haz clic derecho aquí</div><div id=\"sb-context-menu\" class=\"sb-context-menu\" popover=\"auto\"><button type=\"button\" class=\"sb-context-menu__item\">Duplicar</button></div>",
+      "jsApi": "initContextMenu(zoneEl, { menu, anchor, onToast })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--ease-out"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "comp.tooltip-hint",
+      "category": "modals",
+      "label": "Tooltip / Toggletip (popover=hint)",
+      "description": "Tooltip moderno no intrusivo usando `popover='hint'` + `interestfor` con warm-up y fallback ligero.",
+      "classes": [
+        "sb-tooltip"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded\" interestfor=\"tip-1\">Info</button><div id=\"tip-1\" class=\"sb-tooltip\" popover=\"hint\">Atajo: ⌘K</div>",
+      "jsApi": "initTooltipsAndToggletips(rootEl)",
+      "cssTokens": [
+        "--md-sys-color-inverse-surface",
+        "--md-sys-color-inverse-on-surface"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "comp.toast-host",
+      "category": "modals",
+      "label": "Toast Host (Top-Layer + Swipe)",
+      "description": "Notificaciones flotantes en top-layer con swipe-to-dismiss, pausa por pestaña/hover y auto-drenado tras modales.",
+      "classes": [
+        "sbt-layer",
+        "sbt-stack",
+        "sbt-toast"
+      ],
+      "htmlSnippet": "<!-- Se auto-monta en document.body con createToastHost() -->",
+      "jsApi": "const toasts = createToastHost(); toasts.show({ message: \"Guardado\", variant: \"success\" })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-high",
+        "--md-sys-color-success"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "anim.liquid-goo",
+      "category": "anim-modal",
+      "label": "Liquid Goo (2-Blob 60Hz)",
+      "description": "Metaball SVG #liquidModalGoo auto-inyectado con resorte físico 60Hz (k=144, c=14, v0=2400) desde el trigger.",
+      "classes": [
+        "sb-liquid-goo-layer"
+      ],
+      "htmlSnippet": "<!-- Filtro #liquidModalGoo inyectado automáticamente por openModal() -->",
+      "jsApi": "openModal(dialogEl, { originEl: triggerBtn, variant: \"liquid-goo\" })",
+      "cssTokens": [
+        "--motion-scale",
+        "--md-sys-color-on-background"
+      ],
+      "compatibleWith": [
+        "modal.default",
+        "modal.settings-tabs",
+        "modal.command-palette",
+        "modal.buy-me-a-coffee",
+        "modal.feedback",
+        "modal.note-feedback",
+        "modal.create-task",
+        "modal.delete-task",
+        "modal.calendar",
+        "modal.time-picker",
+        "modal.list-deploy",
+        "menu.options-translucent",
+        "sheet.bottom-snap",
+        "comp.context-menu",
+        "comp.tooltip-hint",
+        "comp.toast-host"
+      ]
+    },
+    {
+      "id": "anim.radial-origin",
+      "category": "anim-modal",
+      "label": "Radial Reveal desde Origen",
+      "description": "Expansión con curva firma + velo gradiente radial suave (`power2.out`, `overshoot: 2`) desde el botón origen.",
+      "classes": [
+        "d2-radial-veil"
+      ],
+      "htmlSnippet": "<!-- Velo radial dinámico via revealFromOrigin() -->",
+      "jsApi": "openModal(dialogEl, { originEl: triggerBtn, variant: \"radial-origin\" })",
+      "cssTokens": [
+        "--motion-scale",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "modal.default",
+        "modal.settings-tabs",
+        "modal.command-palette",
+        "modal.buy-me-a-coffee",
+        "modal.feedback",
+        "modal.note-feedback",
+        "modal.create-task",
+        "modal.delete-task",
+        "modal.calendar",
+        "modal.time-picker",
+        "modal.list-deploy",
+        "menu.options-translucent",
+        "sheet.bottom-snap",
+        "comp.context-menu",
+        "comp.tooltip-hint",
+        "comp.toast-host"
+      ]
+    },
+    {
+      "id": "anim.flip-morph",
+      "category": "anim-modal",
+      "label": "FLIP Origin Morph",
+      "description": "Morph geométrico de elemento compartido desde el rect del botón (620ms) con blur de transición.",
+      "classes": [
+        "modal-window-container"
+      ],
+      "htmlSnippet": "<!-- FLIP calculado por getBoundingClientRect() -->",
+      "jsApi": "openModal(dialogEl, { originEl: triggerBtn, variant: \"flip-morph\" })",
+      "cssTokens": [
+        "--motion-scale",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "modal.default",
+        "modal.settings-tabs",
+        "modal.command-palette",
+        "modal.buy-me-a-coffee",
+        "modal.feedback",
+        "modal.note-feedback",
+        "modal.create-task",
+        "modal.delete-task",
+        "modal.calendar",
+        "modal.time-picker",
+        "modal.list-deploy",
+        "menu.options-translucent",
+        "sheet.bottom-snap",
+        "comp.context-menu",
+        "comp.tooltip-hint",
+        "comp.toast-host"
+      ]
+    },
+    {
+      "id": "anim.flow-in-blur",
+      "category": "anim-modal",
+      "label": "Flow-In Blur Stagger",
+      "description": "Entrada suave con desenfoque 10px y cascada escalonada (38ms) en hijos `[data-flow-item]`.",
+      "classes": [
+        "nav-menu-item"
+      ],
+      "htmlSnippet": "<div data-flow-item>Elemento en cascada</div>",
+      "jsApi": "openModal(dialogEl, { originEl: triggerBtn, variant: \"flow-in-blur\" })",
+      "cssTokens": [
+        "--motion-scale"
+      ],
+      "compatibleWith": [
+        "modal.default",
+        "modal.settings-tabs",
+        "modal.command-palette",
+        "modal.buy-me-a-coffee",
+        "modal.feedback",
+        "modal.note-feedback",
+        "modal.create-task",
+        "modal.delete-task",
+        "modal.calendar",
+        "modal.time-picker",
+        "modal.list-deploy",
+        "menu.options-translucent",
+        "sheet.bottom-snap",
+        "comp.context-menu",
+        "comp.tooltip-hint",
+        "comp.toast-host"
+      ]
+    },
+    {
+      "id": "anim.fade-scale",
+      "category": "anim-modal",
+      "label": "Fade & Spring Scale",
+      "description": "Entrada elástica centrada (280ms) con `--spring-pop-easing` y cierre rápido asimétrico (150ms).",
+      "classes": [
+        "sb-dialog"
+      ],
+      "htmlSnippet": "<dialog class=\"sb-dialog\" closedby=\"any\">…</dialog>",
+      "jsApi": "openModal(dialogEl, { variant: \"fade-scale\" })",
+      "cssTokens": [
+        "--spring-pop-easing",
+        "--duration-fast",
+        "--duration-quick"
+      ],
+      "compatibleWith": [
+        "modal.default",
+        "modal.settings-tabs",
+        "modal.command-palette",
+        "modal.buy-me-a-coffee",
+        "modal.feedback",
+        "modal.note-feedback",
+        "modal.create-task",
+        "modal.delete-task",
+        "modal.calendar",
+        "modal.time-picker",
+        "modal.list-deploy",
+        "menu.options-translucent",
+        "sheet.bottom-snap",
+        "comp.context-menu",
+        "comp.tooltip-hint",
+        "comp.toast-host"
+      ]
+    },
+    {
+      "id": "anim.list-unfold",
+      "category": "anim-modal",
+      "label": "List Unfold (macOS Align)",
+      "description": "Alinea la opción activa sobre el botón origen y despliega la lista en eje Y con stagger.",
+      "classes": [
+        "d2-select-menu"
+      ],
+      "htmlSnippet": "<!-- Despliegue vertical anclado a [aria-selected=\"true\"] -->",
+      "jsApi": "openModal(dialogEl, { originEl: triggerBtn, variant: \"list-unfold\" })",
+      "cssTokens": [
+        "--ease-signature",
+        "--motion-scale"
+      ],
+      "compatibleWith": [
+        "modal.list-deploy",
+        "menu.options-translucent",
+        "modal.default"
+      ]
+    },
+    {
+      "id": "anim.sheet-slide",
+      "category": "anim-modal",
+      "label": "Sheet Slide + Drag Flick",
+      "description": "Desliza desde el borde inferior (340ms) y adjunta arrastre 1:1 con cierre por velocidad.",
+      "classes": [
+        "d2-dialog--sheet"
+      ],
+      "htmlSnippet": "<dialog class=\"sb-dialog sb-dialog--stage d2-dialog--sheet\">…</dialog>",
+      "jsApi": "openModal(dialogEl, { variant: \"sheet-slide\" })",
+      "cssTokens": [
+        "--motion-scale",
+        "--ease-out"
+      ],
+      "compatibleWith": [
+        "sheet.bottom-snap",
+        "modal.default",
+        "modal.create-task",
+        "modal.calendar",
+        "modal.time-picker"
+      ]
+    },
+    {
+      "id": "anim.danger-pop",
+      "category": "anim-modal",
+      "label": "Danger Liquid (Energy 0.3)",
+      "description": "Liquid Goo contenido (`energy: 0.3`) tintado en error-container para confirmaciones destructivas.",
+      "classes": [
+        "sb-liquid-goo-layer",
+        "d2-danger-btn"
+      ],
+      "htmlSnippet": "<!-- Liquid Goo destructivo con tinte error-container -->",
+      "jsApi": "openModal(dialogEl, { originEl: triggerBtn, variant: \"danger-pop\" })",
+      "cssTokens": [
+        "--md-sys-color-error-container",
+        "--motion-scale"
+      ],
+      "compatibleWith": [
+        "modal.delete-task",
+        "modal.default"
+      ]
+    },
+    {
+      "id": "anim.view-transition",
+      "category": "anim-modal",
+      "label": "View Transition API",
+      "description": "Transición nativa de documento (`document.startViewTransition`) con degradación segura.",
+      "classes": [],
+      "htmlSnippet": "<!-- Usa ::view-transition-group y runViewTransition() -->",
+      "jsApi": "runViewTransition(() => updateState()) // o openModal(dialogEl, { variant: \"view-transition\" })",
+      "cssTokens": [
+        "--ease-signature",
+        "--motion-scale"
+      ],
+      "compatibleWith": [
+        "modal.default",
+        "modal.settings-tabs",
+        "modal.command-palette",
+        "modal.buy-me-a-coffee",
+        "modal.feedback",
+        "modal.note-feedback",
+        "modal.create-task",
+        "modal.delete-task",
+        "modal.calendar",
+        "modal.time-picker",
+        "modal.list-deploy",
+        "menu.options-translucent",
+        "sheet.bottom-snap",
+        "comp.context-menu",
+        "comp.tooltip-hint",
+        "comp.toast-host"
+      ]
+    },
+    {
+      "id": "anim.instant-kbd",
+      "category": "anim-modal",
+      "label": "Instant Keyboard (0ms)",
+      "description": "Apertura y cierre a 0ms para comandos de teclado de alta frecuencia (⌘K, atajos).",
+      "classes": [
+        "sb-cmdk"
+      ],
+      "htmlSnippet": "<dialog class=\"sb-dialog sb-cmdk\" data-trigger=\"keyboard\">…</dialog>",
+      "jsApi": "openModal(dialogEl, { variant: \"instant-kbd\" })",
+      "cssTokens": [],
+      "compatibleWith": [
+        "modal.command-palette",
+        "modal.default",
+        "modal.create-task"
+      ]
+    },
+    {
+      "id": "anim.ripple",
+      "category": "anim-micro",
+      "label": "Surface Ripple",
+      "description": "Onda radial sutil desde el punto de presión (`--rx`, `--ry`) respetando currentColor.",
+      "classes": [
+        "anim-ripple"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded anim-ripple\">Pulsar</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--motion-scale",
+        "--ease-out"
+      ],
+      "compatibleWith": [
+        "btn.style-1",
+        "btn.style-2",
+        "btn.style-2.rounded",
+        "btn.style-2.playful",
+        "btn.style-3",
+        "btn.style-4",
+        "btn.style-5",
+        "btn.style-6",
+        "btn.style-7",
+        "btn.style-7.primary-pill",
+        "btn.style-7.glass",
+        "btn.style-7.bright",
+        "btn.style-7.cap",
+        "btn.style-7.icon",
+        "btn.style-8",
+        "btn.split",
+        "btn.async",
+        "btn.hold-confirm",
+        "btn.icon-swap",
+        "btn.fab-morph"
+      ]
+    },
+    {
+      "id": "anim.spring-pop",
+      "category": "anim-micro",
+      "label": "Spring Pop Entrance",
+      "description": "Rebote elástico `spring-pop-scale` + `spring-pop-fade` (880ms) para badges, CTAs y tarjetas.",
+      "classes": [
+        "animation-spring-pop"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 primary-container on-primary-container-text rounded animation-spring-pop\">Nuevo</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--spring-pop-easing",
+        "--spring-pop-delay",
+        "--motion-scale"
+      ],
+      "compatibleWith": [
+        "btn.style-1",
+        "btn.style-2",
+        "btn.style-2.rounded",
+        "btn.style-2.playful",
+        "btn.style-3",
+        "btn.style-4",
+        "btn.style-5",
+        "btn.style-6",
+        "btn.style-7",
+        "btn.style-7.primary-pill",
+        "btn.style-7.glass",
+        "btn.style-7.bright",
+        "btn.style-7.cap",
+        "btn.style-7.icon",
+        "btn.style-8",
+        "btn.split",
+        "btn.async",
+        "btn.hold-confirm",
+        "btn.icon-swap",
+        "btn.fab-morph"
+      ]
+    },
+    {
+      "id": "anim.hover-tilt-glare",
+      "category": "anim-micro",
+      "label": "3D Hover Tilt & Glare",
+      "description": "Inclinación 3D amortiguada a 60fps solo para ratón con reflejo especular que sigue al cursor.",
+      "classes": [
+        "sb-tilt-card"
+      ],
+      "htmlSnippet": "<div class=\"sb-tilt-card\">Tarjeta interactiva 3D</div>",
+      "jsApi": "initTiltCard(rootEl)",
+      "cssTokens": [
+        "--gx",
+        "--gy",
+        "--glare-opacity"
+      ],
+      "compatibleWith": [
+        "btn.style-1",
+        "btn.style-2",
+        "btn.style-2.rounded",
+        "btn.style-2.playful",
+        "btn.style-3",
+        "btn.style-4",
+        "btn.style-5",
+        "btn.style-6",
+        "btn.style-7",
+        "btn.style-7.primary-pill",
+        "btn.style-7.glass",
+        "btn.style-7.bright",
+        "btn.style-7.cap",
+        "btn.style-7.icon",
+        "btn.style-8",
+        "btn.split",
+        "btn.async",
+        "btn.hold-confirm",
+        "btn.icon-swap",
+        "btn.fab-morph"
+      ]
+    },
+    {
+      "id": "anim.shimmer-sweep",
+      "category": "anim-micro",
+      "label": "Shimmer Light Sweep",
+      "description": "Destello diagonal periódico ideal para acciones destacadas o estados de carga IA.",
+      "classes": [
+        "anim-shimmer-sweep"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 primary-container on-primary-container-text rounded anim-shimmer-sweep\">Generar con IA</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--motion-scale",
+        "--ease-out"
+      ],
+      "compatibleWith": [
+        "btn.style-1",
+        "btn.style-2",
+        "btn.style-2.rounded",
+        "btn.style-2.playful",
+        "btn.style-3",
+        "btn.style-4",
+        "btn.style-5",
+        "btn.style-6",
+        "btn.style-7",
+        "btn.style-7.primary-pill",
+        "btn.style-7.glass",
+        "btn.style-7.bright",
+        "btn.style-7.cap",
+        "btn.style-7.icon",
+        "btn.style-8",
+        "btn.split",
+        "btn.async",
+        "btn.hold-confirm",
+        "btn.icon-swap",
+        "btn.fab-morph"
+      ]
+    },
+    {
+      "id": "anim.error-shake",
+      "category": "anim-micro",
+      "label": "Error Shake Vibration",
+      "description": "Sacudida horizontal ±5px (300ms) para retroalimentación inmediata de validación o bloqueo.",
+      "classes": [
+        "anim-error-shake"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 error-container error-text rounded anim-error-shake\">Validar</button>",
+      "jsApi": null,
+      "cssTokens": [
+        "--motion-scale",
+        "--md-sys-color-error"
+      ],
+      "compatibleWith": [
+        "btn.style-1",
+        "btn.style-2",
+        "btn.style-2.rounded",
+        "btn.style-2.playful",
+        "btn.style-3",
+        "btn.style-4",
+        "btn.style-5",
+        "btn.style-6",
+        "btn.style-7",
+        "btn.style-7.primary-pill",
+        "btn.style-7.glass",
+        "btn.style-7.bright",
+        "btn.style-7.cap",
+        "btn.style-7.icon",
+        "btn.style-8",
+        "btn.split",
+        "btn.async",
+        "btn.hold-confirm",
+        "btn.icon-swap",
+        "btn.fab-morph",
+        "input.style-1",
+        "input.style-2",
+        "input.floating-label"
+      ]
+    },
+    {
+      "id": "anim.icon-fill",
+      "category": "anim-micro",
+      "label": "Icon Variable Fill",
+      "description": "Rellena progresivamente el trazo interno `.sb-fill` del icono SVG al hacer hover o activar.",
+      "classes": [
+        "anim-icon-fill"
+      ],
+      "htmlSnippet": "<button type=\"button\" class=\"style-7 rounded anim-icon-fill\"><span class=\"material-symbols-rounded\">star</span><span>Favorito</span></button>",
+      "jsApi": "hydrateIcons(rootEl)",
+      "cssTokens": [
+        "--motion-scale",
+        "--ease-spring-soft"
+      ],
+      "compatibleWith": [
+        "btn.style-1",
+        "btn.style-2",
+        "btn.style-2.rounded",
+        "btn.style-2.playful",
+        "btn.style-3",
+        "btn.style-4",
+        "btn.style-5",
+        "btn.style-6",
+        "btn.style-7",
+        "btn.style-7.primary-pill",
+        "btn.style-7.glass",
+        "btn.style-7.bright",
+        "btn.style-7.cap",
+        "btn.style-7.icon",
+        "btn.style-8",
+        "btn.split",
+        "btn.async",
+        "btn.hold-confirm",
+        "btn.icon-swap",
+        "btn.fab-morph"
+      ]
+    },
+    {
+      "id": "anim.slot-text",
+      "category": "anim-micro",
+      "label": "SlotText Carácter por Carácter",
+      "description": "Reemplaza titulares letra a letra usando `Intl.Segmenter` y micro-blur vertical.",
+      "classes": [
+        "char-slot"
+      ],
+      "htmlSnippet": "<span id=\"hero-slot\">Organiza sin fricción</span>",
+      "jsApi": "setSlotText(el, \"Nuevo titular\", \"up\")",
+      "cssTokens": [
+        "--motion-scale"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "anim.rolling-number",
+      "category": "anim-micro",
+      "label": "RollingNumber Odómetro",
+      "description": "Contador numérico tipo odómetro con columnas de ancho fijo (tabular-nums, 0 CLS).",
+      "classes": [
+        "rolling-digit-col"
+      ],
+      "htmlSnippet": "<span id=\"counter-slot\" data-value=\"4\">4</span>",
+      "jsApi": "setRollingNumber(el, 5)",
+      "cssTokens": [
+        "--motion-scale"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "anim.sticky-fold",
+      "category": "anim-micro",
+      "label": "Sticky Note Fold & Tilt",
+      "description": "Dobleces de esquina interactivos y arrastre con inclinación física según velocidad.",
+      "classes": [
+        "sticky-note",
+        "is-folded"
+      ],
+      "htmlSnippet": "<div class=\"sticky-note-frame\"><div class=\"sticky-note\" data-sticky-color=\"yellow\">…</div></div>",
+      "jsApi": "initStickyDemo(canvasEl)",
+      "cssTokens": [
+        "--motion-scale"
+      ],
+      "compatibleWith": [
+        "comp.sticky-note"
+      ]
+    },
+    {
+      "id": "comp.data-table",
+      "category": "components",
+      "label": "Responsive Sortable Data Table",
+      "description": "Tabla responsive con `@container`, `command='--sort'`, `moveBefore()` y Scoped View Transition.",
+      "classes": [
+        "sb-table-wrap",
+        "sb-table"
+      ],
+      "htmlSnippet": "<div class=\"sb-table-wrap\"><table id=\"my-table\" class=\"sb-table\">…</table></div>",
+      "jsApi": "initSortableTable(tableEl, { onSort })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-surface-container"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    },
+    {
+      "id": "comp.kanban",
+      "category": "components",
+      "label": "Kanban Drag & Drop Board",
+      "description": "Tablero Kanban con clon flotante elevado, inclinación física ±5° y reordenación suave.",
+      "classes": [
+        "board-grid",
+        "board-column",
+        "task-card"
+      ],
+      "htmlSnippet": "<div class=\"board-grid\"><div class=\"board-column\" data-col=\"Pendiente\"><div class=\"board-column-cards\"><article class=\"task-card\">…</article></div></div></div>",
+      "jsApi": "initKanbanDrag(boardEl, { onMove })",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    },
+    {
+      "id": "comp.sticky-note",
+      "category": "components",
+      "label": "Sticky Note (6 Swatches + Fold)",
+      "description": "Nota adhesiva arrastrable con 6 colores, cinta adhesiva y esquina plegable.",
+      "classes": [
+        "sticky-note-canvas",
+        "sticky-note-frame",
+        "sticky-note"
+      ],
+      "htmlSnippet": "<div class=\"sticky-note-canvas\"><div class=\"sticky-note-frame\"><div class=\"sticky-note\" data-sticky-color=\"yellow\">…</div></div></div>",
+      "jsApi": "initStickyDemo(canvasEl)",
+      "cssTokens": [
+        "--md-sys-color-surface-container"
+      ],
+      "compatibleWith": [
+        "anim.sticky-fold"
+      ]
+    },
+    {
+      "id": "comp.agent-lens",
+      "category": "components",
+      "label": "AgentLens Spatial Selection",
+      "description": "Selección rectangular Alt+Drag sobre entidades del lienzo que emite chips de contexto.",
+      "classes": [
+        "agent-lens-zone",
+        "agent-lens-box"
+      ],
+      "htmlSnippet": "<div class=\"agent-lens-zone\"><div data-entity data-label=\"Tarea 1\">…</div><div data-lens-chips></div></div>",
+      "jsApi": "initAgentLens(zoneEl, { requireAlt, onCapture })",
+      "cssTokens": [
+        "--md-sys-color-primary",
+        "--md-sys-color-primary-container"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "comp.skeleton-reveal",
+      "category": "components",
+      "label": "Semantic Skeleton Loader (aria-busy)",
+      "description": "Esqueleto de carga accesible con `aria-busy='true'`, `inert`, shimmer y revelado limpio.",
+      "classes": [
+        "sb-skeleton-card",
+        "sb-skeleton-line"
+      ],
+      "htmlSnippet": "<div data-skeleton-box class=\"sb-skeleton-card\" aria-busy=\"true\">…</div>",
+      "jsApi": "initSkeletonBadgesStepper(rootEl)",
+      "cssTokens": [
+        "--md-sys-color-surface-container",
+        "--md-sys-color-surface-container-high"
+      ],
+      "compatibleWith": [
+        "anim.shimmer-sweep"
+      ]
+    },
+    {
+      "id": "comp.stepper",
+      "category": "components",
+      "label": "Interactive Stepper & Progress Ring",
+      "description": "Indicador de pasos interactivo sincronizado con barra lineal y anillo SVG.",
+      "classes": [
+        "sb-stepper",
+        "sb-step",
+        "sb-progress-ring"
+      ],
+      "htmlSnippet": "<ol data-stepper class=\"sb-stepper\"><li class=\"sb-step is-done\">Paso 1</li><li class=\"sb-step is-current\" aria-current=\"step\">Paso 2</li></ol>",
+      "jsApi": "initSkeletonBadgesStepper(rootEl, { initialStep: 1 })",
+      "cssTokens": [
+        "--md-sys-color-primary",
+        "--md-sys-color-surface-container-high"
+      ],
+      "compatibleWith": [
+        "anim.rolling-number"
+      ]
+    },
+    {
+      "id": "comp.banner-stack",
+      "category": "components",
+      "label": "Collapsible Banner Stack",
+      "description": "Pila de avisos apilados en perspectiva 3D que se expande y colapsa suavemente.",
+      "classes": [
+        "sb-banner-stack",
+        "sb-banner"
+      ],
+      "htmlSnippet": "<div data-banner-stack class=\"sb-banner-stack\"><div class=\"sb-banner\">Aviso 1</div><div class=\"sb-banner\">Aviso 2</div></div>",
+      "jsApi": "initBannerStack(rootEl)",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--ease-signature"
+      ],
+      "compatibleWith": []
+    },
+    {
+      "id": "comp.ai-stream",
+      "category": "components",
+      "label": "AI Matrix Loader & Word Stream",
+      "description": "Indicador de pensamiento matricial 3×3 y revelado de respuesta palabra por palabra.",
+      "classes": [
+        "sb-matrix-loader",
+        "sb-stream-word"
+      ],
+      "htmlSnippet": "<div class=\"sb-matrix-loader\" aria-hidden=\"true\"><span></span></div><p data-ai-stream-output></p>",
+      "jsApi": "initAiStreamingDemo(rootEl, { text })",
+      "cssTokens": [
+        "--md-sys-color-primary",
+        "--motion-scale"
+      ],
+      "compatibleWith": [
+        "anim.shimmer-sweep"
+      ]
+    },
+    {
+      "id": "theme.gray.light",
+      "category": "themes",
+      "label": "Gray (Claro)",
+      "description": "Paleta 1:1 \"Gray\" en modo claro (swatch #b5b5b5).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"gray\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"gray\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #fcf8f8",
+        "--md-sys-color-primary: #5d5f5f",
+        "--md-sys-color-primary-container: #373737"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.gray.dark",
+      "category": "themes",
+      "label": "Gray (Oscuro)",
+      "description": "Paleta 1:1 \"Gray\" en modo oscuro (swatch #b5b5b5).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"gray\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"gray\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #141313",
+        "--md-sys-color-primary: #dfdfde",
+        "--md-sys-color-primary-container: #b5b5b5"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.oled.light",
+      "category": "themes",
+      "label": "Oled (Claro)",
+      "description": "Paleta 1:1 \"Oled\" en modo claro (swatch #000000).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"oled\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"oled\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #fbf9fc",
+        "--md-sys-color-primary: #000000",
+        "--md-sys-color-primary-container: #000000"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.oled.dark",
+      "category": "themes",
+      "label": "Oled (Oscuro)",
+      "description": "Paleta 1:1 \"Oled\" en modo oscuro (swatch #000000).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"oled\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"oled\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #000000",
+        "--md-sys-color-primary: #ffffff",
+        "--md-sys-color-primary-container: #ffffff"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.red.light",
+      "category": "themes",
+      "label": "Red (Claro)",
+      "description": "Paleta 1:1 \"Red\" en modo claro (swatch #db3331).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"red\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"red\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #fff8f7",
+        "--md-sys-color-primary: #a50012",
+        "--md-sys-color-primary-container: #db3331"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.red.dark",
+      "category": "themes",
+      "label": "Red (Oscuro)",
+      "description": "Paleta 1:1 \"Red\" en modo oscuro (swatch #db3331).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"red\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"red\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #1e0f0e",
+        "--md-sys-color-primary: #ffb4ac",
+        "--md-sys-color-primary-container: #db3331"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.brown.light",
+      "category": "themes",
+      "label": "Brown (Claro)",
+      "description": "Paleta 1:1 \"Brown\" en modo claro (swatch #f7830f).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"brown\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"brown\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #fff8f5",
+        "--md-sys-color-primary: #944b00",
+        "--md-sys-color-primary-container: #ff9947"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.brown.dark",
+      "category": "themes",
+      "label": "Brown (Oscuro)",
+      "description": "Paleta 1:1 \"Brown\" en modo oscuro (swatch #f7830f).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"brown\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"brown\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #1b110a",
+        "--md-sys-color-primary: #ffbc8d",
+        "--md-sys-color-primary-container: #f7830f"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.neogreen.light",
+      "category": "themes",
+      "label": "Neogreen (Claro)",
+      "description": "Paleta 1:1 \"Neogreen\" en modo claro (swatch #00f46b).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"neogreen\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"neogreen\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #f1fded",
+        "--md-sys-color-primary: #006e2c",
+        "--md-sys-color-primary-container: #4dff7e"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.neogreen.dark",
+      "category": "themes",
+      "label": "Neogreen (Oscuro)",
+      "description": "Paleta 1:1 \"Neogreen\" en modo oscuro (swatch #00f46b).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"neogreen\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"neogreen\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #0c160d",
+        "--md-sys-color-primary: #ffffff",
+        "--md-sys-color-primary-container: #00f46b"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.blue.light",
+      "category": "themes",
+      "label": "Blue (Claro)",
+      "description": "Paleta 1:1 \"Blue\" en modo claro (swatch #005eeb).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"blue\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"blue\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #faf8ff",
+        "--md-sys-color-primary: #0045b2",
+        "--md-sys-color-primary-container: #0066ff"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.blue.dark",
+      "category": "themes",
+      "label": "Blue (Oscuro)",
+      "description": "Paleta 1:1 \"Blue\" en modo oscuro (swatch #005eeb).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"blue\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"blue\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #10131c",
+        "--md-sys-color-primary: #b3c5ff",
+        "--md-sys-color-primary-container: #005eeb"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.super-blue.light",
+      "category": "themes",
+      "label": "Super Blue (Claro)",
+      "description": "Paleta 1:1 \"Super Blue\" en modo claro (swatch #344df6).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"super-blue\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"super-blue\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #fbf8ff",
+        "--md-sys-color-primary: #0028db",
+        "--md-sys-color-primary-container: #4058ff"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.super-blue.dark",
+      "category": "themes",
+      "label": "Super Blue (Oscuro)",
+      "description": "Paleta 1:1 \"Super Blue\" en modo oscuro (swatch #344df6).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"super-blue\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"super-blue\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #12131c",
+        "--md-sys-color-primary: #bcc2ff",
+        "--md-sys-color-primary-container: #344df6"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.purple.light",
+      "category": "themes",
+      "label": "Purple (Claro)",
+      "description": "Paleta 1:1 \"Purple\" en modo claro (swatch #6e00f1).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"purple\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"purple\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #fef7ff",
+        "--md-sys-color-primary: #5e00d0",
+        "--md-sys-color-primary-container: #853fff"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.purple.dark",
+      "category": "themes",
+      "label": "Purple (Oscuro)",
+      "description": "Paleta 1:1 \"Purple\" en modo oscuro (swatch #6e00f1).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"purple\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"purple\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #15121d",
+        "--md-sys-color-primary: #d2bcff",
+        "--md-sys-color-primary-container: #6e00f1"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.pink.light",
+      "category": "themes",
+      "label": "Pink (Claro)",
+      "description": "Paleta 1:1 \"Pink\" en modo claro (swatch #c400e8).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"pink\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"pink\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #fff7fa",
+        "--md-sys-color-primary: #8900a3",
+        "--md-sys-color-primary-container: #c400e8"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.pink.dark",
+      "category": "themes",
+      "label": "Pink (Oscuro)",
+      "description": "Paleta 1:1 \"Pink\" en modo oscuro (swatch #c400e8).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"pink\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"pink\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #1a101b",
+        "--md-sys-color-primary: #f7acff",
+        "--md-sys-color-primary-container: #c400e8"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.pastel-pink.light",
+      "category": "themes",
+      "label": "Pastel Pink (Claro)",
+      "description": "Paleta 1:1 \"Pastel Pink\" en modo claro (swatch #D97CB9).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"pastel-pink\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"pastel-pink\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #FFF9FB",
+        "--md-sys-color-primary: #E891C9",
+        "--md-sys-color-primary-container: #FFD9EF"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.pastel-pink.dark",
+      "category": "themes",
+      "label": "Pastel Pink (Oscuro)",
+      "description": "Paleta 1:1 \"Pastel Pink\" en modo oscuro (swatch #D97CB9).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"pastel-pink\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"pastel-pink\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #1D171C",
+        "--md-sys-color-primary: #FFB3DB",
+        "--md-sys-color-primary-container: #D97CB9"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.black.light",
+      "category": "themes",
+      "label": "Black (Claro)",
+      "description": "Paleta 1:1 \"Black\" en modo claro (swatch #000000).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"black\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"black\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #fbf9fc",
+        "--md-sys-color-primary: #000000",
+        "--md-sys-color-primary-container: #000000"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.black.dark",
+      "category": "themes",
+      "label": "Black (Oscuro)",
+      "description": "Paleta 1:1 \"Black\" en modo oscuro (swatch #000000).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"black\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"black\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #131316",
+        "--md-sys-color-primary: #b4c7ed",
+        "--md-sys-color-primary-container: #b4c7ed"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.green.light",
+      "category": "themes",
+      "label": "Green (Claro)",
+      "description": "Paleta 1:1 \"Green\" en modo claro (swatch #4bd97b).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"green\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"green\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #f4fcf0",
+        "--md-sys-color-primary: #006d34",
+        "--md-sys-color-primary-container: #5de989"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.green.dark",
+      "category": "themes",
+      "label": "Green (Oscuro)",
+      "description": "Paleta 1:1 \"Green\" en modo oscuro (swatch #4bd97b).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"green\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"green\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #0e150f",
+        "--md-sys-color-primary: #9fffb3",
+        "--md-sys-color-primary-container: #4bd97b"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.orange.light",
+      "category": "themes",
+      "label": "Orange (Claro)",
+      "description": "Paleta 1:1 \"Orange\" en modo claro (swatch #F47700).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"orange\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"orange\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #FFF9F0",
+        "--md-sys-color-primary: #F47700",
+        "--md-sys-color-primary-container: #FFB347"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.orange.dark",
+      "category": "themes",
+      "label": "Orange (Oscuro)",
+      "description": "Paleta 1:1 \"Orange\" en modo oscuro (swatch #F47700).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"orange\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"orange\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #1A1A1A",
+        "--md-sys-color-primary: #FFC988",
+        "--md-sys-color-primary-container: #F47700"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.cold-blue.light",
+      "category": "themes",
+      "label": "Cold Blue (Claro)",
+      "description": "Paleta 1:1 \"Cold Blue\" en modo claro (swatch #00aef5).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"cold-blue\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"cold-blue\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #f6faff",
+        "--md-sys-color-primary: #006590",
+        "--md-sys-color-primary-container: #55c0ff"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.cold-blue.dark",
+      "category": "themes",
+      "label": "Cold Blue (Oscuro)",
+      "description": "Paleta 1:1 \"Cold Blue\" en modo oscuro (swatch #00aef5).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"cold-blue\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"cold-blue\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #0f1418",
+        "--md-sys-color-primary: #96d3ff",
+        "--md-sys-color-primary-container: #00aef5"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.modern-1.light",
+      "category": "themes",
+      "label": "Modern (Claro)",
+      "description": "Paleta 1:1 \"Modern\" en modo claro (swatch #005eeb).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"modern-1\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"modern-1\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #faf8ff",
+        "--md-sys-color-primary: #0045b2",
+        "--md-sys-color-primary-container: #0066ff"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.modern-1.dark",
+      "category": "themes",
+      "label": "Modern (Oscuro)",
+      "description": "Paleta 1:1 \"Modern\" en modo oscuro (swatch #005eeb).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"modern-1\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"modern-1\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #10131c",
+        "--md-sys-color-primary: #b3c5ff",
+        "--md-sys-color-primary-container: #005eeb"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.funny.light",
+      "category": "themes",
+      "label": "Funny (Claro)",
+      "description": "Paleta 1:1 \"Funny\" en modo claro (swatch #004f58).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"funny\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"funny\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #f8fcff",
+        "--md-sys-color-primary: #006874",
+        "--md-sys-color-primary-container: #9af0ff"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.funny.dark",
+      "category": "themes",
+      "label": "Funny (Oscuro)",
+      "description": "Paleta 1:1 \"Funny\" en modo oscuro (swatch #004f58).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"funny\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"funny\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #01121a",
+        "--md-sys-color-primary: #22d3ee",
+        "--md-sys-color-primary-container: #004f58"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.new.light",
+      "category": "themes",
+      "label": "New (Claro)",
+      "description": "Paleta 1:1 \"New\" en modo claro (swatch #A7856B).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"new\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"new\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #FAF5F0",
+        "--md-sys-color-primary: #6B4A31",
+        "--md-sys-color-primary-container: #A7856B"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.new.dark",
+      "category": "themes",
+      "label": "New (Oscuro)",
+      "description": "Paleta 1:1 \"New\" en modo oscuro (swatch #A7856B).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"new\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"new\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #211A15",
+        "--md-sys-color-primary: #C4A68D",
+        "--md-sys-color-primary-container: #A7856B"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.new2.light",
+      "category": "themes",
+      "label": "New 2 (Claro)",
+      "description": "Paleta 1:1 \"New 2\" en modo claro (swatch #00D434).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"new2\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"new2\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #F0FAF5",
+        "--md-sys-color-primary: #00D434",
+        "--md-sys-color-primary-container: #69FF85"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.new2.dark",
+      "category": "themes",
+      "label": "New 2 (Oscuro)",
+      "description": "Paleta 1:1 \"New 2\" en modo oscuro (swatch #00D434).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"new2\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"new2\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #0A120D",
+        "--md-sys-color-primary: #A3FFB7",
+        "--md-sys-color-primary-container: #00D434"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.black-green.light",
+      "category": "themes",
+      "label": "Black Green (Claro)",
+      "description": "Paleta 1:1 \"Black Green\" en modo claro (swatch #002605).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"black-green\" data-scheme=\"light\">",
+      "jsApi": "initTheme({ defaultTheme: \"black-green\", defaultScheme: \"light\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #f9faf3",
+        "--md-sys-color-primary: #001c03",
+        "--md-sys-color-primary-container: #113f14"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "theme.black-green.dark",
+      "category": "themes",
+      "label": "Black Green (Oscuro)",
+      "description": "Paleta 1:1 \"Black Green\" en modo oscuro (swatch #002605).",
+      "classes": [],
+      "htmlSnippet": "<html data-theme=\"black-green\" data-scheme=\"dark\">",
+      "jsApi": "initTheme({ defaultTheme: \"black-green\", defaultScheme: \"dark\" })",
+      "cssTokens": [
+        "--md-sys-color-background: #111410",
+        "--md-sys-color-primary: #a0d499",
+        "--md-sys-color-primary-container: #002605"
+      ],
+      "compatibleWith": [
+        "nav.style-1",
+        "nav.style-2",
+        "nav.style-3",
+        "nav.style-4",
+        "nav.style-5",
+        "nav.style-6",
+        "nav.style-7"
+      ]
+    },
+    {
+      "id": "nav.style-1",
+      "category": "nav",
+      "label": "Nav Clásica (style-1)",
+      "description": "Sidebar fija 270px con divisor 1px y columnas Kanban rectas.",
+      "classes": [
+        "nav-shell",
+        "style-1"
+      ],
+      "htmlSnippet": "<nav class=\"nav-shell style-1\" aria-label=\"Navegación principal\">…</nav>",
+      "jsApi": "navEl.className = \"nav-shell style-1\"",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    },
+    {
+      "id": "nav.style-2",
+      "category": "nav",
+      "label": "Nav Bonita (style-2)",
+      "description": "Columna centrada 200px de píldoras flotantes sin iconos.",
+      "classes": [
+        "nav-shell",
+        "style-2"
+      ],
+      "htmlSnippet": "<nav class=\"nav-shell style-2\" aria-label=\"Navegación principal\">…</nav>",
+      "jsApi": "navEl.className = \"nav-shell style-2\"",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    },
+    {
+      "id": "nav.style-3",
+      "category": "nav",
+      "label": "Nav Dock (style-3)",
+      "description": "Dock inferior flotante tipo glass translúcido (oculta por defecto en ?v=58).",
+      "classes": [
+        "nav-shell",
+        "style-3"
+      ],
+      "htmlSnippet": "<nav class=\"nav-shell style-3\" aria-label=\"Navegación principal\">…</nav>",
+      "jsApi": "navEl.className = \"nav-shell style-3\"",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    },
+    {
+      "id": "nav.style-4",
+      "category": "nav",
+      "label": "Nav Guapa (style-4)",
+      "description": "Sidebar 270px con lienzo .app-view enmarcado redondeado (24px).",
+      "classes": [
+        "nav-shell",
+        "style-4"
+      ],
+      "htmlSnippet": "<nav class=\"nav-shell style-4\" aria-label=\"Navegación principal\">…</nav>",
+      "jsApi": "navEl.className = \"nav-shell style-4\"",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    },
+    {
+      "id": "nav.style-5",
+      "category": "nav",
+      "label": "Nav Tasks (style-5)",
+      "description": "Rail izquierdo 80px de círculos 56px que mutan a squircle 12px activo (por defecto).",
+      "classes": [
+        "nav-shell",
+        "style-5"
+      ],
+      "htmlSnippet": "<nav class=\"nav-shell style-5\" aria-label=\"Navegación principal\">…</nav>",
+      "jsApi": "navEl.className = \"nav-shell style-5\"",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    },
+    {
+      "id": "nav.style-6",
+      "category": "nav",
+      "label": "Nav Melon (style-6)",
+      "description": "Sidebar limpia con tinte de primary-container y header backdrop-blur 16px.",
+      "classes": [
+        "nav-shell",
+        "style-6"
+      ],
+      "htmlSnippet": "<nav class=\"nav-shell style-6\" aria-label=\"Navegación principal\">…</nav>",
+      "jsApi": "navEl.className = \"nav-shell style-6\"",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    },
+    {
+      "id": "nav.style-7",
+      "category": "nav",
+      "label": "Nav Tunnel (style-7)",
+      "description": "Sidebar tipográfica con escala por vecindad (:has(+*:hover)) y columnas 32px.",
+      "classes": [
+        "nav-shell",
+        "style-7"
+      ],
+      "htmlSnippet": "<nav class=\"nav-shell style-7\" aria-label=\"Navegación principal\">…</nav>",
+      "jsApi": "navEl.className = \"nav-shell style-7\"",
+      "cssTokens": [
+        "--md-sys-color-surface-container-low",
+        "--md-sys-color-primary-container",
+        "--ease-signature"
+      ],
+      "compatibleWith": [
+        "anim.view-transition"
+      ]
+    }
+  ]
+}

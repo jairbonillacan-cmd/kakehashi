@@ -1,0 +1,60 @@
+{
+  "name": "devand-ui",
+  "version": "1.0.0",
+  "description": "Librería personal UX/UI, sistema de diseño atómico de 19 temas, 7 navegaciones, modales Stepbro 1:1 y motor de microinteracciones con Modern Web APIs.",
+  "type": "module",
+  "main": "./src/js/index.js",
+  "module": "./src/js/index.js",
+  "types": "./src/js/index.d.ts",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "src",
+    "dist",
+    "skill",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/js/index.d.ts",
+      "import": "./src/js/index.js",
+      "default": "./src/js/index.js"
+    },
+    "./styles.css": "./src/css/index.css",
+    "./reset.css": "./src/css/reset.css",
+    "./tokens.css": "./src/css/01-tokens.css",
+    "./themes.css": "./src/css/02-themes-19.css",
+    "./atomic.css": "./src/css/03-atomic.css",
+    "./presets.css": "./src/css/04-presets-buttons-inputs.css",
+    "./motion.css": "./src/css/05-motion.css",
+    "./nav.css": "./src/css/06-nav-styles-7.css",
+    "./components.css": "./src/css/components.css",
+    "./catalog.json": "./src/catalog.json",
+    "./dist/devand-ui.min.css": "./dist/devand-ui.min.css",
+    "./dist/devand-ui.reset.min.css": "./dist/devand-ui.reset.min.css",
+    "./dist/devand-ui.min.js": "./dist/devand-ui.min.js",
+    "./dist/devand-ui.iife.min.js": "./dist/devand-ui.iife.min.js"
+  },
+  "scripts": {
+    "catalog": "node scripts/generate-catalog.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "python -m http.server 8765"
+  },
+  "keywords": [
+    "ui-kit",
+    "design-system",
+    "css-layers",
+    "popover",
+    "dialog",
+    "animations",
+    "microinteractions",
+    "themes",
+    "stepbro"
+  ],
+  "author": "jairbonillacan-cmd",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

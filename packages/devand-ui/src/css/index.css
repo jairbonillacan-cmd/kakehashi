@@ -1,0 +1,14 @@
+/* ==========================================================================
+   devand-ui · index.css (Entrypoint completo de librería sin reset obligatorio)
+   Importa todas las capas @layer en orden determinista.
+   Para HTML/CSS puro sin Tailwind, importa también "devand-ui/reset.css" antes.
+   ========================================================================== */
+
+@import "./01-tokens.css";
+@import "./02-themes-19.css";
+@import "./03-atomic.css";
+@import "./04-presets-buttons-inputs.css";
+@import "./05-motion.css";
+@import "./06-nav-styles-7.css";
+@import "./07-components-audited.css";
+@import "./08-components-new.css";

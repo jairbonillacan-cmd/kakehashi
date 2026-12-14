@@ -1,0 +1,116 @@
+/* ==========================================================================
+   devand-ui · reset.css (Opcional)
+   No se importa automáticamente en styles.css para no romper Tailwind u otros
+   resets de proyecto. Impórtalo primero si trabajas en HTML/CSS puro.
+   ========================================================================== */
+
+@layer reset, tokens, themes, atomic, presets, motion, nav, components, showcase, utilities;
+
+@layer reset {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    height: 100%;
+    accent-color: var(--md-sys-color-primary);
+    scrollbar-color: var(--sb-scrollbar-thumb) var(--sb-scrollbar-track);
+    scrollbar-width: thin;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    overscroll-behavior: none;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overscroll-behavior: none;
+    background: var(--md-sys-color-background);
+    color: var(--md-sys-color-on-background);
+    font-family: var(--app-main-font);
+    font-size: 14px;
+    line-height: 1.45;
+    font-size-adjust: from-font;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Controles táctiles nativos (mobile-native: sin delay de 300ms ni selección accidental en long-press) */
+  button,
+  [role="button"],
+  [role="tab"],
+  summary,
+  .status-chip,
+  .d2-meta,
+  .d2-kbd {
+    touch-action: manipulation;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  /* Legacy WebKit scrollbar fallback (Modern Web Guidance: customize-scrollbar-color-and-thickness) */
+  @supports not (scrollbar-color: auto) {
+    html,
+    .app-view,
+    .cmdk-list,
+    .modal-window,
+    .sb-table-wrap {
+      scrollbar-width: auto;
+    }
+
+    :is(html, .app-view, .cmdk-list, .modal-window, .sb-table-wrap)::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+
+    :is(html, .app-view, .cmdk-list, .modal-window, .sb-table-wrap)::-webkit-scrollbar-thumb {
+      background: var(--sb-scrollbar-thumb);
+      border-radius: 99px;
+    }
+
+    :is(html, .app-view, .cmdk-list, .modal-window, .sb-table-wrap)::-webkit-scrollbar-track {
+      background: var(--sb-scrollbar-track);
+    }
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+    color: inherit;
+  }
+
+  /* Foco accesible visible corregido (WCAG 2.4.7 / 1.4.11 >= 3:1) */
+  :where(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--md-sys-color-primary);
+    outline-offset: 2px;
+  }
+
+  /* Skip-to-content accesible (WCAG 2.4.1) */
+  .skip-link {
+    position: fixed;
+    inset-block-start: 12px;
+    inset-inline-start: 12px;
+    z-index: 5000;
+    padding: 10px 16px;
+    border-radius: 64px;
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    font-weight: 500;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .25);
+    transform: translateY(-160%);
+    transition: transform calc(.18s * var(--motion-scale, 1)) var(--ease-out);
+  }
+  .skip-link:focus-visible {
+    transform: translateY(0);
+  }
+
+  /* Indicador visual consistente para regiones inert (Modern Web Guidance: html) */
+  [inert], [inert] * {
+    cursor: default;
+    user-select: none;
+  }
+}

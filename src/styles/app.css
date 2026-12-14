@@ -1,0 +1,1821 @@
+/* ==========================================================================
+   Kakehashi — Application Styles inside @layer showcase
+   Composes natively with devand-ui's @layer order:
+   reset, tokens, themes, atomic, presets, motion, nav, components, showcase, utilities
+   All durations are tokenized via devand-ui (--duration-*, --ease-*, --motion-scale).
+   ========================================================================== */
+
+@layer showcase {
+  :root {
+    --jp-font: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", sans-serif;
+    --kh-accent-pitch: light-dark(#c6302c, #ff6b63);
+    --kh-accent-es: light-dark(#0f6b47, #5ee0a6);
+    --kh-accent-en: light-dark(#1a53c8, #8fb5ff);
+    --kh-accent-warn: light-dark(#9a5b00, #f5bd4f);
+    --kh-hairline: color-mix(in oklab, var(--md-sys-color-on-background) 9%, transparent);
+    --kh-hairline-strong: color-mix(in oklab, var(--md-sys-color-on-background) 16%, transparent);
+  }
+
+  /* Screen-reader-only compatibility alias for devand-ui's #sb-toast-announcer (.sr-only) */
+  .sr-only:where(:not(:focus-within, :active)) {
+    position: absolute;
+    clip-path: inset(50%);
+    overflow: hidden;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    white-space: nowrap;
+  }
+
+  /* Skip link — visible only on keyboard focus (WCAG 2.4.1) */
+  .kh-skip-link {
+    position: fixed;
+    inset-block-start: 12px;
+    inset-inline-start: 12px;
+    z-index: 9999;
+    padding: 10px 16px;
+    border-radius: 12px;
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  }
+
+  /* Japanese typography defaults */
+  [lang="ja"] {
+    font-family: var(--jp-font);
+    font-feature-settings: "palt" 0;
+  }
+
+  ruby rt {
+    font-size: 0.42em;
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface-variant);
+    letter-spacing: 0.02em;
+  }
+
+  /* Main layout rhythm (4px scale, real desktop proportions) */
+  .kh-main-wrap {
+    inline-size: 100%;
+    max-inline-size: 1320px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-block-end: 40px;
+  }
+
+  .kh-header-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .kh-header-title-group {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-inline-size: 0;
+  }
+
+  .kh-header-title-group h1 {
+    margin: 0;
+    font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.85rem);
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    font-weight: 500;
+    outline: none;
+  }
+
+  .kh-header-subtitle {
+    margin: 0;
+    font-size: 13px;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .kh-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .kh-bridge-tabs {
+    flex-shrink: 0;
+  }
+
+  .kh-tip-host {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+  }
+
+  /* Open tooltips & toggletips below triggers by default (prevents top-header viewport clipping) */
+  @supports (position-area: block-end) {
+    .kh-tip-host [popover].sb-tooltip,
+    .kh-tip-host [popover].sb-toggletip {
+      position-area: block-end;
+      position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+      transform-origin: top center;
+    }
+    .kh-tip-host [popover].sb-tooltip .sb-tooltip__inner,
+    .kh-tip-host [popover].sb-toggletip .sb-toggletip__inner {
+      margin-block-end: 0;
+      margin-block-start: 8px;
+    }
+    .kh-tip-host .sb-tooltip__inner::after {
+      inset-block-end: auto;
+      inset-block-start: -5px;
+    }
+  }
+
+  .kh-caret {
+    transition: transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-caret-open {
+    transform: rotate(180deg);
+    transition: transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-motion-badge {
+    border: none;
+    cursor: pointer;
+    font-family: var(--app-mono-font);
+  }
+
+  /* Sync pill */
+  .kh-sync-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 64px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface-variant);
+    background: var(--md-sys-color-surface-container-low);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+  }
+
+  .kh-sync-dot {
+    inline-size: 7px;
+    block-size: 7px;
+    border-radius: 50%;
+    background: var(--md-sys-color-outline);
+  }
+  .kh-sync-dot[data-state="synced"] { background: var(--md-sys-color-success); }
+  .kh-sync-dot[data-state="syncing"] { background: var(--kh-accent-en); }
+  .kh-sync-dot[data-state="offline"] { background: var(--kh-accent-warn); }
+
+  /* Brand button in sidebar — respects devand-ui style-5 & style-7 .nav-name collapse */
+  .app-nav:is(.style-5, .style-7) button.nav-button.first-button .kh-brand-glyph {
+    display: none;
+  }
+
+  .kh-brand-glyph {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: 28px;
+    block-size: 28px;
+    border-radius: 8px;
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    font-family: var(--jp-font);
+    font-size: 15px;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+
+  /* Quiet monochrome keycap badges (Signature detail) */
+  .kh-kbd {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-inline-size: 22px;
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-family: var(--app-mono-font);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.3;
+    background: var(--md-sys-color-surface-container-high);
+    color: var(--md-sys-color-on-surface-variant);
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset, 0 1px 0 var(--kh-hairline-strong);
+  }
+
+  /* Surface panels (strictly neutral ramp, quiet hairlines, nested radii) */
+  .kh-panel {
+    container: panel / inline-size;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    border-radius: 20px;
+    background: var(--md-sys-color-surface-container-low);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+  }
+
+  .kh-panel--raised {
+    background: var(--md-sys-color-background);
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset;
+  }
+
+  /* Harmonize devand-ui .sb-tilt-card with Kakehashi panel spacing */
+  .sb-tilt-card.kh-tilt-panel {
+    border-radius: 22px;
+    padding: 20px;
+  }
+
+  /* Compact Hold-to-Confirm variant for inline card controls */
+  .btn-hold-confirm.kh-hold-compact {
+    padding: 6px 12px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  /* Circular Mastery Ring alignment */
+  .kh-ring-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  /* Extended 2px/4px spacing utilities complementing devand-ui atomic scale */
+  .gap-2  { gap: 2px; }
+  .gap-6  { gap: 6px; }
+  .gap-10 { gap: 10px; }
+  .gap-14 { gap: 14px; }
+  .gap-18 { gap: 18px; }
+  .gap-20 { gap: 20px; }
+
+  .kh-ring-box {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .kh-ring-pct {
+    position: absolute;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--md-sys-color-on-surface);
+    pointer-events: none;
+  }
+
+  .kh-slot-host {
+    display: inline-flex;
+    align-items: baseline;
+  }
+
+  .kh-section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .kh-section-head h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .kh-muted {
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .kh-mono {
+    font-family: var(--app-mono-font);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Non-uniform entrance wave on initial Overview load (< 300ms total, Choreograph rule) */
+  @keyframes kh-rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px) scale(0.985);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @keyframes kh-reveal-enter {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+      filter: blur(3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+  }
+
+  @keyframes kh-fade-only {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .kh-enter-lead {
+      animation: kh-rise calc(var(--duration-fast, 240ms) * var(--motion-scale, 1)) var(--ease-out) both;
+    }
+    .kh-enter-support-1 {
+      animation: kh-rise calc(220ms * var(--motion-scale, 1)) var(--ease-out) calc(45ms * var(--motion-scale, 1)) both;
+    }
+    .kh-enter-support-2 {
+      animation: kh-rise calc(200ms * var(--motion-scale, 1)) var(--ease-out) calc(80ms * var(--motion-scale, 1)) both;
+    }
+    .kh-enter-support-3 {
+      animation: kh-rise calc(180ms * var(--motion-scale, 1)) var(--ease-out) calc(110ms * var(--motion-scale, 1)) both;
+    }
+  }
+
+  /* Overview Asymmetric Studio Grid */
+  .kh-overview-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  @container showcase (inline-size < 740px) {
+    .kh-overview-hero {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .kh-stats-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  @container showcase (inline-size < 760px) {
+    .kh-stats-row {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .kh-stat-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 20px;
+    border-radius: 16px;
+    background: var(--md-sys-color-surface-container-low);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+  }
+
+  .kh-stat-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .kh-stat-value {
+    font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .kh-stat-delta {
+    font-size: 12px;
+    color: var(--md-sys-color-outline);
+  }
+
+  .kh-bridge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  @container showcase (inline-size < 680px) {
+    .kh-bridge-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .kh-shortcut-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--md-sys-color-background);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+  }
+
+  /* English mobile stacked labels for devand-ui .sb-table narrow container query */
+  table.sb-table.kh-decks-table {
+    --label-1: "Bridge focus";
+    --label-2: "Deck";
+    --label-3: "Level";
+    --label-4: "Due / Total";
+  }
+
+  @container table (inline-size < 380px) {
+    table.sb-table.kh-decks-table td:nth-child(2)::before {
+      content: var(--label-1);
+      font-size: 12px;
+      color: var(--md-sys-color-outline);
+    }
+  }
+
+  .kh-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    inline-size: fit-content;
+    padding: 3px 9px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 500;
+    background: var(--md-sys-color-surface-container);
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .kh-tag--es {
+    background: color-mix(in oklab, var(--kh-accent-es) 14%, var(--md-sys-color-background));
+    color: var(--kh-accent-es);
+  }
+
+  .kh-tag--en {
+    background: color-mix(in oklab, var(--kh-accent-en) 14%, var(--md-sys-color-background));
+    color: var(--kh-accent-en);
+  }
+
+  .kh-tag--warn {
+    background: color-mix(in oklab, var(--kh-accent-warn) 16%, var(--md-sys-color-background));
+    color: var(--kh-accent-warn);
+  }
+
+  .kh-tag--pitch {
+    background: color-mix(in oklab, var(--kh-accent-pitch) 12%, var(--md-sys-color-background));
+    color: var(--kh-accent-pitch);
+  }
+
+  /* Bridge Gloss Parallel Rows */
+  .kh-gloss-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .kh-gloss-row {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  .kh-gloss-code {
+    flex-shrink: 0;
+    inline-size: 46px;
+    font-family: var(--app-mono-font);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--md-sys-color-outline);
+  }
+
+  .kh-gloss-text {
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .kh-gloss-text--hero {
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  /* Pitch Accent Contour Rail (Signature Visual Element) */
+  .kh-pitch-rail {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 14px;
+    border-radius: 12px;
+    background: var(--md-sys-color-surface-container-low);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+  }
+
+  .kh-pitch-svg {
+    display: block;
+    overflow: visible;
+  }
+
+  .kh-pitch-line {
+    fill: none;
+    stroke: var(--kh-accent-pitch);
+    stroke-width: 2.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .kh-pitch-dot {
+    fill: var(--kh-accent-pitch);
+  }
+
+  .kh-pitch-dot--particle {
+    fill: var(--md-sys-color-background);
+    stroke: var(--kh-accent-pitch);
+    stroke-width: 2;
+  }
+
+  @keyframes kh-pitch-stroke {
+    from { stroke-dashoffset: var(--kh-pitch-len, 120); }
+    to { stroke-dashoffset: 0; }
+  }
+
+  @keyframes kh-dot-pop {
+    from {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .kh-pitch-line--draw {
+      stroke-dasharray: var(--kh-pitch-len, 120);
+      stroke-dashoffset: var(--kh-pitch-len, 120);
+      animation: kh-pitch-stroke calc(380ms * var(--motion-scale, 1)) var(--ease-smooth-out) forwards;
+    }
+
+    .kh-pitch-dot--anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: kh-dot-pop calc(240ms * var(--motion-scale, 1)) var(--ease-out)
+        calc(var(--kh-dot-i, 0) * 45ms * var(--motion-scale, 1)) both;
+    }
+  }
+
+  .kh-pitch-mora {
+    font-family: var(--jp-font);
+    font-size: 13px;
+    fill: var(--md-sys-color-on-surface);
+    text-anchor: middle;
+  }
+
+  .kh-pitch-caption {
+    font-size: 11px;
+    font-family: var(--app-mono-font);
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  /* ==========================================================================
+     FSRS Flashcards Arena — Physical Deck Stack + 3D Perspective Flip Stage
+     ========================================================================== */
+  .kh-flashcard-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 20px;
+    align-items: start;
+    overflow-x: clip;
+  }
+
+  @container showcase (inline-size < 760px) {
+    .kh-flashcard-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .kh-deck-strip {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .kh-card-stage {
+    position: relative;
+    perspective: 1400px;
+    min-block-size: 440px;
+    min-inline-size: 0;
+    inline-size: 100%;
+    overflow-x: clip;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding-block-end: 14px;
+  }
+
+  /* Subtle physical deck cards stacked beneath the active card */
+  .kh-deck-ghost {
+    position: absolute;
+    inset-inline: 14px;
+    inset-block: 14px 4px;
+    border-radius: 24px;
+    background: var(--md-sys-color-surface-container);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+    pointer-events: none;
+    transform-origin: bottom center;
+  }
+
+  .kh-deck-ghost--1 {
+    transform: translateY(8px) scale(0.965);
+    opacity: 0.72;
+    z-index: 0;
+  }
+
+  .kh-deck-ghost--2 {
+    inset-inline: 26px;
+    transform: translateY(15px) scale(0.93);
+    opacity: 0.42;
+    z-index: 0;
+  }
+
+  .kh-swipe-shell {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    touch-action: pan-y;
+    cursor: grab;
+    user-select: none;
+    will-change: transform;
+  }
+
+  .kh-swipe-shell:active {
+    cursor: grabbing;
+  }
+
+  @keyframes kh-card-deal-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px) scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .kh-card-deal {
+      animation: kh-card-deal-in calc(var(--duration-fast, 240ms) * var(--motion-scale, 1)) var(--ease-smooth-out) both;
+    }
+  }
+
+  /* True 3D Flip Container (front/back CSS Grid overlay for natural height) */
+  .kh-flip-card {
+    position: relative;
+    flex: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    inline-size: 100%;
+    min-inline-size: 0;
+    transform-style: preserve-3d;
+    transition: transform calc(440ms * var(--motion-scale, 1)) var(--ease-signature);
+  }
+
+  .kh-flip-card[data-flipped="true"] {
+    transform: rotateY(180deg);
+  }
+
+  .kh-flip-card[data-instant="true"] {
+    transition-duration: 0ms;
+  }
+
+  .kh-flip-face {
+    grid-area: 1 / 1;
+    min-inline-size: 0;
+    inline-size: 100%;
+    max-inline-size: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .kh-flip-face--front {
+    transform: rotateY(0deg);
+  }
+
+  .kh-flip-face--back {
+    transform: rotateY(180deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .kh-flip-card {
+      transform: none !important;
+      transition: none;
+    }
+    .kh-flip-face--back {
+      transform: none;
+    }
+    .kh-flip-card[data-flipped="false"] .kh-flip-face--back,
+    .kh-flip-card[data-flipped="true"] .kh-flip-face--front {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .kh-flip-face {
+      transition: opacity 120ms var(--ease-out);
+    }
+  }
+
+  .kh-rating-dock--enter {
+    animation: kh-rise calc(200ms * var(--motion-scale, 1)) var(--ease-out) both;
+  }
+
+  .kh-swipe-badge {
+    position: absolute;
+    inset-block-start: 16px;
+    z-index: 4;
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity calc(var(--duration-micro, 100ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-swipe-badge--left {
+    inset-inline-start: 16px;
+    background: var(--md-sys-color-error-container);
+    color: var(--md-sys-color-on-error-container);
+  }
+
+  .kh-swipe-badge--right {
+    inset-inline-end: 16px;
+    background: color-mix(in oklab, var(--kh-accent-es) 20%, var(--md-sys-color-background));
+    color: var(--kh-accent-es);
+  }
+
+  .kh-swipe-badge--up {
+    inset-inline-start: 50%;
+    transform: translateX(-50%);
+    background: color-mix(in oklab, var(--kh-accent-en) 20%, var(--md-sys-color-background));
+    color: var(--kh-accent-en);
+  }
+
+  .kh-flashcard-surface {
+    position: relative;
+    flex: 1;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    min-block-size: 400px;
+    border-radius: 24px;
+    padding: 28px;
+    background: var(--md-sys-color-surface-container-low);
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset, 0 12px 32px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    overflow-wrap: anywhere;
+  }
+
+  .kh-card-meta-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .kh-card-jp-hero {
+    font-size: clamp(2.25rem, 1.8rem + 2vw, 3.6rem);
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: 0.01em;
+    text-align: center;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .kh-card-romaji {
+    text-align: center;
+    font-family: var(--app-mono-font);
+    font-size: 14px;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  /* Pointer reveal uses micro-blur + 6px rise; keyboard Space uses 0ms instant (Emil Kowalski) */
+  .kh-card-reveal {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-block-start: 16px;
+    border-block-start: 1px solid var(--kh-hairline);
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .kh-card-reveal[data-instant="false"] {
+      animation: kh-reveal-enter calc(var(--duration-fast, 240ms) * var(--motion-scale, 1)) var(--ease-smooth-out) both;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .kh-card-reveal[data-instant="false"] {
+      animation: kh-fade-only 120ms var(--ease-out) both;
+    }
+  }
+
+  .kh-card-reveal[data-instant="true"] {
+    animation: none;
+    transition-duration: 0ms;
+  }
+
+  .kh-bridge-callout {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: var(--md-sys-color-background);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+  }
+
+  .kh-trap-callout {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: color-mix(in oklab, var(--kh-accent-warn) 12%, var(--md-sys-color-background));
+    color: var(--md-sys-color-on-surface);
+    box-shadow: 0 0 0 1px color-mix(in oklab, var(--kh-accent-warn) 35%, transparent) inset;
+    font-size: 13px;
+  }
+
+  /* 4-button FSRS rating dock */
+  .kh-rating-dock {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  @container panel (inline-size < 460px) {
+    .kh-rating-dock {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .kh-rating-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-block-size: 58px;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 14px;
+    background: var(--md-sys-color-surface-container);
+    color: var(--md-sys-color-on-surface);
+    cursor: pointer;
+    transition: transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                background-color calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-rating-btn:active {
+    transform: scale(0.97);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .kh-rating-btn:hover {
+      background: var(--md-sys-color-surface-container-high);
+      transform: translateY(-1px);
+    }
+  }
+
+  .kh-rating-btn[data-rating="1"] {
+    box-shadow: 0 0 0 1px color-mix(in oklab, var(--md-sys-color-error) 36%, transparent) inset;
+  }
+  .kh-rating-btn[data-rating="3"] {
+    box-shadow: 0 0 0 1px color-mix(in oklab, var(--kh-accent-es) 42%, transparent) inset;
+  }
+  .kh-rating-btn[data-rating="4"] {
+    box-shadow: 0 0 0 1px color-mix(in oklab, var(--kh-accent-en) 42%, transparent) inset;
+  }
+
+  /* ==========================================================================
+     Kana Dojo Matrix & 60s Blitz Sprint
+     ========================================================================== */
+  .kh-kana-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(300px, 1fr);
+    gap: 20px;
+    align-items: start;
+  }
+
+  @container showcase (inline-size < 760px) {
+    .kh-kana-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .kh-kana-matrix {
+    display: grid;
+    grid-template-columns: 68px repeat(5, minmax(0, 1fr));
+    gap: 6px;
+    align-items: center;
+  }
+
+  .kh-kana-col-head {
+    text-align: center;
+    font-family: var(--app-mono-font);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--md-sys-color-outline);
+    padding-block: 4px;
+  }
+
+  .kh-kana-row-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .kh-kana-cell {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-block-size: 58px;
+    padding: 6px 4px;
+    border: none;
+    border-radius: 12px;
+    background: var(--md-sys-color-background);
+    color: var(--md-sys-color-on-surface);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+    cursor: pointer;
+    transition: transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                background-color calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-kana-cell:active {
+    transform: scale(0.96);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .kh-kana-cell:hover {
+      background: var(--md-sys-color-surface-container-high);
+      transform: translateY(-1px);
+    }
+  }
+
+  .kh-kana-cell[aria-pressed="true"] {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    box-shadow: 0 0 0 1px var(--md-sys-color-primary) inset;
+  }
+
+  .kh-kana-cell[data-mastery="mastered"]:not([aria-pressed="true"]) {
+    background: color-mix(in oklab, var(--kh-accent-es) 14%, var(--md-sys-color-background));
+    box-shadow: 0 0 0 1px color-mix(in oklab, var(--kh-accent-es) 40%, transparent) inset;
+  }
+
+  .kh-kana-cell[data-mastery="shaky"]:not([aria-pressed="true"]) {
+    background: color-mix(in oklab, var(--kh-accent-warn) 14%, var(--md-sys-color-background));
+    box-shadow: 0 0 0 1px color-mix(in oklab, var(--kh-accent-warn) 42%, transparent) inset;
+  }
+
+  .kh-kana-char {
+    font-family: var(--jp-font);
+    font-size: 22px;
+    line-height: 1.15;
+    font-weight: 500;
+  }
+
+  .kh-kana-romaji {
+    font-family: var(--app-mono-font);
+    font-size: 11px;
+    opacity: 0.78;
+  }
+
+  .kh-kana-status-glyph {
+    position: absolute;
+    inset-block-start: 4px;
+    inset-inline-end: 6px;
+    font-size: 10px;
+    font-weight: 600;
+  }
+
+  .kh-blitz-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 32px 24px;
+    border-radius: 20px;
+    background: var(--md-sys-color-background);
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset;
+    text-align: center;
+  }
+
+  .kh-blitz-char {
+    font-family: var(--jp-font);
+    font-size: clamp(4.5rem, 3.8rem + 3vw, 6.5rem);
+    line-height: 1.05;
+    font-weight: 500;
+  }
+
+  .kh-blitz-input {
+    max-inline-size: 240px;
+    text-align: center;
+    font-family: var(--app-mono-font);
+    font-size: 22px !important;
+    letter-spacing: 0.08em;
+  }
+
+  /* ==========================================================================
+     Kanji X-Ray Lab
+     ========================================================================== */
+  .kh-kanji-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+    gap: 10px;
+  }
+
+  .kh-kanji-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 14px 10px;
+    border: none;
+    border-radius: 16px;
+    background: var(--md-sys-color-background);
+    color: var(--md-sys-color-on-surface);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+    cursor: pointer;
+    transition: transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                background-color calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-kanji-tile:active { transform: scale(0.97); }
+  @media (hover: hover) and (pointer: fine) {
+    .kh-kanji-tile:hover {
+      background: var(--md-sys-color-surface-container-high);
+      transform: translateY(-2px);
+    }
+  }
+  .kh-kanji-tile[aria-pressed="true"] {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+  }
+
+  .kh-kanji-tile__glyph {
+    font-family: var(--jp-font);
+    font-size: 32px;
+    line-height: 1.1;
+    font-weight: 500;
+  }
+
+  .kh-radical-equation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: var(--md-sys-color-surface-container);
+  }
+
+  .kh-radical-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: var(--md-sys-color-background);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+  }
+
+  /* ==========================================================================
+     Sentence Forge (Particle LEGO Board + devand-ui Stepper)
+     ========================================================================== */
+  .kh-stepper-wrap {
+    flex-wrap: wrap;
+  }
+
+  .kh-sentence-tray {
+    min-block-size: 84px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--md-sys-color-background);
+    box-shadow: 0 0 0 1.5px var(--kh-hairline-strong) inset;
+    transition: box-shadow calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-sentence-tray[data-status="correct"] {
+    box-shadow: 0 0 0 2px var(--kh-accent-es) inset;
+  }
+
+  .kh-sentence-tray[data-status="wrong"] {
+    box-shadow: 0 0 0 2px var(--md-sys-color-error) inset;
+  }
+
+  .kh-token-tile {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    min-block-size: 48px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 12px;
+    background: var(--md-sys-color-surface-container);
+    color: var(--md-sys-color-on-surface);
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset;
+    cursor: pointer;
+    transition: transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                background-color calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-token-tile:active { transform: scale(0.96); }
+  @media (hover: hover) and (pointer: fine) {
+    .kh-token-tile:hover {
+      background: var(--md-sys-color-surface-container-high);
+      transform: translateY(-1px);
+    }
+  }
+
+  .kh-token-tile[data-role="particle"] {
+    background: color-mix(in oklab, var(--kh-accent-pitch) 12%, var(--md-sys-color-surface-container));
+    box-shadow: 0 0 0 1px color-mix(in oklab, var(--kh-accent-pitch) 36%, transparent) inset;
+  }
+
+  /* ==========================================================================
+     Immersion Micro-Dialogues
+     ========================================================================== */
+  .kh-dialogue-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .kh-dialogue-line {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 20px;
+    border-radius: 18px;
+    background: var(--md-sys-color-background);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+  }
+
+  .kh-dialogue-line[data-role="you"] {
+    background: var(--md-sys-color-surface-container-low);
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset;
+  }
+
+  .kh-token-pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .kh-token-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 10px;
+    background: var(--md-sys-color-surface-container);
+    color: var(--md-sys-color-on-surface);
+    font-family: var(--jp-font);
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-token-pill:active { transform: scale(0.97); }
+  .kh-token-pill[aria-pressed="true"] {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+  }
+
+  /* Modal Surfaces inside devand-ui sb-dialog--stage */
+  .kh-modal-surface {
+    inline-size: min(94dvw, 680px);
+    max-block-size: min(86dvh, 780px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 24px;
+    border-radius: 28px;
+    background: var(--md-sys-color-background);
+    color: var(--md-sys-color-on-surface);
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset, 0 24px 64px rgba(0, 0, 0, 0.34);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .kh-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .kh-modal-header h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  /* Stepbro 3-Tab Settings Sidebar Footer + Mobile Adaptation */
+  .kh-studio-sidebar-foot {
+    margin-block-start: auto;
+    padding: 12px 8px 4px;
+    border-block-start: 1px solid var(--kh-hairline);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  @media only screen and (max-width: 680px) {
+    .modal-window-container.settings-modal-container {
+      inline-size: 100dvw;
+      block-size: 100dvh;
+      border-radius: 0;
+    }
+    .modal-window.settings-modal {
+      border-radius: 0;
+    }
+    .settings-panel {
+      flex-direction: column;
+    }
+    .settings-sidebar {
+      min-inline-size: 0;
+      max-inline-size: none;
+      border-block-end: 1px solid var(--kh-hairline);
+      padding: 12px 16px;
+      gap: 10px;
+    }
+    .settings-tabs.orientation-vertical {
+      flex-direction: row;
+      min-inline-size: 0;
+      overflow-x: auto;
+    }
+    .settings-tabs.orientation-vertical .pretty-tabs__tab {
+      justify-content: center;
+      padding: 7px 6px;
+      font-size: 11.5px;
+      gap: 4px;
+      flex: 1 1 auto;
+      min-inline-size: 0;
+    }
+    .kh-studio-sidebar-foot {
+      display: none;
+    }
+
+    /* Mobile bottom dock & 3D flashcard containment (<= 680px)
+       Utility buttons (Sheet, Cmd+K, Studio) live in the top header on mobile,
+       freeing 100% of the bottom dock for all 7 study modules with >= 46px targets. */
+    .app-view-content {
+      overflow-x: clip;
+    }
+    .kh-flashcard-surface {
+      padding: 18px;
+      min-block-size: 360px;
+    }
+    .kh-deck-ghost {
+      inset-inline: 10px;
+    }
+    .kh-deck-ghost--2 {
+      inset-inline: 18px;
+    }
+    .app-nav.mobile-style-1 {
+      margin: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+    }
+    .app-nav.mobile-style-1 .action-buttons-container {
+      display: none;
+    }
+    .app-nav.mobile-style-1 .nav-buttons-container {
+      inline-size: 100%;
+      padding: 5px;
+      gap: 2px;
+      overflow-x: visible;
+    }
+    .app-nav.mobile-style-1 button.nav-button {
+      min-inline-size: 0;
+      inline-size: auto;
+      flex: 1 1 0;
+      block-size: 46px;
+      padding: 8px 4px;
+    }
+    .app-nav.mobile-style-1 button.nav-button[active="true"] {
+      min-inline-size: 0;
+      flex: 1.35 1 0;
+    }
+  }
+
+  /* Reference Bottom Sheet scroll & Yōon grid */
+  .kh-sheet-scroll {
+    max-block-size: 56dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-inline-end: 4px;
+  }
+
+  .kh-yoon-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  @media (max-width: 520px) {
+    .kh-yoon-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ==========================================================================
+     Signature Motion Primitives (transitions.dev + Emil Kowalski)
+     - View choreography, Theme Ambient Sheen, Success Check stroke-draw,
+       Celebration Spark Burst, Learn-More Chevron, Live Audio EQ, Guided Lessons
+     ========================================================================== */
+  .kh-locale-btn {
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .kh-view-enter {
+      animation: kh-rise calc(220ms * var(--motion-scale, 1)) var(--ease-smooth-out) both;
+    }
+  }
+
+  /* Subtle theme-adaptive ambient sheen (inherits active devand-ui theme tokens) */
+  .kh-hero-ambient {
+    position: relative;
+    overflow: clip;
+    background-image:
+      radial-gradient(
+        ellipse 70% 60% at 92% 8%,
+        color-mix(in oklab, var(--md-sys-color-primary-container) 16%, transparent),
+        transparent 70%
+      ),
+      radial-gradient(
+        ellipse 50% 45% at 8% 95%,
+        color-mix(in oklab, var(--md-sys-color-tertiary-container) 11%, transparent),
+        transparent 68%
+      );
+  }
+
+  /* transitions.dev Learn-More Spreading Chevron (24-learn-more-hover) */
+  .kh-learn-chevron {
+    display: inline-flex;
+    align-items: center;
+    transform: translateX(0);
+    transition: transform calc(260ms * var(--motion-scale, 1)) var(--ease-smooth-out);
+  }
+
+  .kh-learn-arm {
+    transform-box: view-box;
+    transform-origin: 10px 8px;
+    vector-effect: non-scaling-stroke;
+    transition: transform calc(260ms * var(--motion-scale, 1)) var(--ease-smooth-out);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .kh-learn-btn:hover .kh-learn-chevron {
+      transform: translateX(3px);
+    }
+    .kh-learn-btn:hover .kh-learn-arm--top {
+      transform: rotate(9deg);
+    }
+    .kh-learn-btn:hover .kh-learn-arm--bot {
+      transform: rotate(-9deg);
+    }
+  }
+
+  /* transitions.dev Success Check (10-success-check: rotate + blur + Y-bob + stroke-draw) */
+  .kh-success-check {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transform-origin: center;
+    opacity: 0;
+    color: var(--kh-accent-es);
+    will-change: transform, opacity, filter;
+  }
+
+  .kh-success-check svg {
+    display: block;
+    overflow: visible;
+  }
+
+  .kh-success-check__ring {
+    fill: color-mix(in oklab, var(--kh-accent-es) 14%, var(--md-sys-color-background));
+    stroke: var(--kh-accent-es);
+    stroke-width: 2.25;
+  }
+
+  .kh-success-check__path {
+    stroke: var(--kh-accent-es);
+    stroke-dasharray: var(--kh-check-len, 32);
+    stroke-dashoffset: var(--kh-check-len, 32);
+  }
+
+  @keyframes kh-check-fade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes kh-check-rot { from { transform: rotate(64deg) scale(0.92); } to { transform: rotate(0deg) scale(1); } }
+  @keyframes kh-check-blur { from { filter: blur(8px); } to { filter: blur(0); } }
+  @keyframes kh-check-bob { from { translate: 0 24px; } to { translate: 0 0; } }
+  @keyframes kh-check-draw { to { stroke-dashoffset: 0; } }
+
+  .kh-success-check[data-state="in"] {
+    animation:
+      kh-check-fade calc(420ms * var(--motion-scale, 1)) var(--ease-smooth-out) forwards,
+      kh-check-rot  calc(420ms * var(--motion-scale, 1)) var(--ease-smooth-out) forwards,
+      kh-check-blur calc(420ms * var(--motion-scale, 1)) var(--ease-smooth-out) forwards,
+      kh-check-bob  calc(460ms * var(--motion-scale, 1)) cubic-bezier(0.34, 1.35, 0.64, 1) forwards;
+  }
+
+  .kh-success-check[data-state="in"] .kh-success-check__path {
+    animation: kh-check-draw calc(420ms * var(--motion-scale, 1)) var(--ease-smooth-out)
+      calc(80ms * var(--motion-scale, 1)) forwards;
+  }
+
+  /* Celebration Spark Burst (composite transform + opacity only) */
+  .kh-celebration-anchor {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .kh-burst {
+    position: absolute;
+    inset: 50% auto auto 50%;
+    inline-size: 0;
+    block-size: 0;
+    pointer-events: none;
+    z-index: 5;
+  }
+
+  .kh-burst__ray {
+    position: absolute;
+    inset: 0;
+  }
+
+  @keyframes kh-spark-fly {
+    0% {
+      opacity: 1;
+      transform: translate(-50%, -10px) scale(0.95);
+    }
+    70% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform: translate(-50%, -52px) scale(0.4);
+    }
+  }
+
+  .kh-burst__dot {
+    display: block;
+    inline-size: 6px;
+    block-size: 6px;
+    border-radius: 50%;
+    background: var(--md-sys-color-primary);
+    animation: kh-spark-fly calc(560ms * var(--motion-scale, 1)) var(--ease-out) forwards;
+  }
+
+  .kh-burst__ray[data-tone="1"] .kh-burst__dot {
+    background: var(--kh-accent-es);
+    inline-size: 5px;
+    block-size: 9px;
+    border-radius: 99px;
+  }
+
+  .kh-burst__ray[data-tone="2"] .kh-burst__dot {
+    background: var(--kh-accent-warn);
+  }
+
+  /* Live 3-Bar Audio Equalizer while speaking */
+  @keyframes kh-eq-bounce {
+    0%, 100% { transform: scaleY(0.35); }
+    50% { transform: scaleY(1); }
+  }
+
+  .kh-eq-bars {
+    display: inline-flex;
+    align-items: flex-end;
+    gap: 2px;
+    inline-size: 14px;
+    block-size: 14px;
+  }
+
+  .kh-eq-bars > span {
+    flex: 1;
+    block-size: 100%;
+    border-radius: 99px;
+    background: currentColor;
+    transform-origin: bottom center;
+    animation: kh-eq-bounce calc(460ms * var(--motion-scale, 1)) var(--ease-in-out) infinite;
+  }
+
+  .kh-eq-bars > span:nth-child(2) {
+    animation-delay: calc(120ms * var(--motion-scale, 1));
+  }
+
+  .kh-eq-bars > span:nth-child(3) {
+    animation-delay: calc(240ms * var(--motion-scale, 1));
+  }
+
+  /* Tactile Pop for Kana/Kanji Inspector glyph and Sentence Forge snapped tiles */
+  @keyframes kh-pop-settle {
+    0% {
+      opacity: 0.25;
+      transform: scale(0.92) translateY(4px);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .kh-glyph-pop,
+    .kh-tile-pop {
+      animation: kh-pop-settle calc(200ms * var(--motion-scale, 1)) var(--ease-spring-soft) both;
+    }
+  }
+
+  /* ==========================================================================
+     Guided Lessons Curriculum & Interactive Player
+     ========================================================================== */
+  .kh-lesson-hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .kh-lessons-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  @container showcase (inline-size < 680px) {
+    .kh-lessons-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .kh-lesson-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+    border-radius: 20px;
+    background: var(--md-sys-color-surface-container-low);
+    box-shadow: 0 0 0 1px var(--kh-hairline) inset;
+    transition: transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                box-shadow calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                background-color calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-lesson-card--next {
+    background: var(--md-sys-color-background);
+    box-shadow: 0 0 0 1.5px color-mix(in oklab, var(--md-sys-color-primary) 42%, transparent) inset,
+                0 8px 24px rgba(0, 0, 0, 0.08);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .kh-lesson-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset, 0 12px 28px rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  .kh-lesson-glyph {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: 48px;
+    block-size: 48px;
+    border-radius: 14px;
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    font-family: var(--jp-font);
+    font-size: 24px;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+
+  .kh-lesson-stage {
+    gap: 24px;
+    padding: clamp(20px, 2.5vw, 32px);
+    min-block-size: 420px;
+    justify-content: space-between;
+  }
+
+  /* Directional Lesson Step Slide (choreograph Step 5 + transitions.dev 08-page-side-by-side) */
+  @keyframes kh-step-from-right {
+    from {
+      opacity: 0;
+      transform: translateX(18px);
+      filter: blur(3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+      filter: blur(0);
+    }
+  }
+
+  @keyframes kh-step-from-left {
+    from {
+      opacity: 0;
+      transform: translateX(-18px);
+      filter: blur(3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+      filter: blur(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .kh-step-slide[data-dir="forward"] {
+      animation: kh-step-from-right calc(var(--duration-fast, 240ms) * var(--motion-scale, 1)) var(--ease-smooth-out) both;
+    }
+    .kh-step-slide[data-dir="backward"] {
+      animation: kh-step-from-left calc(var(--duration-fast, 240ms) * var(--motion-scale, 1)) var(--ease-smooth-out) both;
+    }
+  }
+
+  .kh-lesson-notes-grid,
+  .kh-compare-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  @container panel (inline-size < 520px) {
+    .kh-lesson-notes-grid,
+    .kh-compare-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .kh-compare-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 18px;
+    border: none;
+    border-radius: 18px;
+    background: var(--md-sys-color-surface-container-low);
+    color: var(--md-sys-color-on-surface);
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset;
+    text-align: start;
+    cursor: pointer;
+    transition: transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                background-color calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                box-shadow calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-compare-card:active { transform: scale(0.98); }
+  @media (hover: hover) and (pointer: fine) {
+    .kh-compare-card:hover {
+      background: var(--md-sys-color-surface-container);
+      transform: translateY(-2px);
+    }
+  }
+  .kh-compare-card.is-active {
+    background: var(--md-sys-color-background);
+    box-shadow: 0 0 0 2px var(--md-sys-color-primary) inset;
+  }
+
+  .kh-quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .kh-quiz-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    inline-size: 100%;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 16px;
+    background: var(--md-sys-color-surface-container-low);
+    color: var(--md-sys-color-on-surface);
+    box-shadow: 0 0 0 1px var(--kh-hairline-strong) inset;
+    cursor: pointer;
+    transition: transform calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                background-color calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out),
+                box-shadow calc(var(--duration-quick, 150ms) * var(--motion-scale, 1)) var(--ease-out);
+  }
+
+  .kh-quiz-option:active { transform: scale(0.985); }
+  @media (hover: hover) and (pointer: fine) {
+    .kh-quiz-option:hover {
+      background: var(--md-sys-color-surface-container);
+    }
+  }
+  .kh-quiz-option.is-selected {
+    background: var(--md-sys-color-surface-container);
+    box-shadow: 0 0 0 2px var(--md-sys-color-primary) inset;
+  }
+  .kh-quiz-option.is-correct {
+    background: color-mix(in oklab, var(--kh-accent-es) 14%, var(--md-sys-color-background));
+    box-shadow: 0 0 0 2px var(--kh-accent-es) inset;
+  }
+  .kh-quiz-option.is-wrong {
+    background: var(--md-sys-color-error-container);
+    color: var(--md-sys-color-on-error-container);
+    box-shadow: 0 0 0 2px var(--md-sys-color-error) inset;
+  }
+
+  .kh-lesson-feedback {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 16px;
+  }
+
+  .kh-lesson-feedback--ok {
+    background: color-mix(in oklab, var(--kh-accent-es) 12%, var(--md-sys-color-background));
+    box-shadow: 0 0 0 1px color-mix(in oklab, var(--kh-accent-es) 40%, transparent) inset;
+  }
+
+  .kh-lesson-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-block-start: 16px;
+    border-block-start: 1px solid var(--kh-hairline);
+  }
+
+  .kh-lesson-complete {
+    align-items: center;
+    text-align: center;
+    padding: 40px 24px;
+    gap: 18px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .kh-success-check { animation: none !important; opacity: 1; }
+    .kh-success-check__path { animation: none !important; stroke-dashoffset: 0 !important; }
+    .kh-burst { display: none; }
+    .kh-learn-chevron, .kh-learn-arm { transition: none !important; }
+    .kh-eq-bars > span { animation: none !important; transform: scaleY(0.7); }
+    .kh-pitch-line--draw { animation: none !important; stroke-dashoffset: 0 !important; }
+    .kh-pitch-dot--anim { animation: none !important; }
+  }
+
+  /* Forced Colors Mode support (Modern Web Guidance) */
+  @media (forced-colors: active) {
+    .kh-panel,
+    .kh-stat-card,
+    .kh-flashcard-surface,
+    .kh-kana-cell,
+    .kh-kanji-tile,
+    .kh-token-tile,
+    .kh-sentence-tray,
+    .kh-dialogue-line,
+    .kh-modal-surface {
+      border: 1px solid CanvasText;
+    }
+
+    .kh-pitch-line,
+    .kh-pitch-dot {
+      stroke: Highlight;
+      fill: Highlight;
+    }
+  }
+}
